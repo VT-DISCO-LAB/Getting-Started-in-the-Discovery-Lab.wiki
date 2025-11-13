@@ -1,0 +1,1 @@
+Equipped with equipment for electrical/electronic testing and prototyping.
