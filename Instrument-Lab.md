@@ -1,0 +1,1 @@
+Outfitted with state-of-the-art instruments for Gas Chromatography - Mass Spectrometry, Liquid Chromatography - Mass Spectrometry, microbial identification, polymer analysis, and protein analysis.
