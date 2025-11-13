@@ -1,9 +1,19 @@
 # **Welcome-to-the-Discovery-Lab**
-![alt](url)
 Welcome to the Discovery Lab Wiki, where users can access key resources and information to help you get started working in the lab!
 
-## **About This Wiki*** 
+## **About This Wiki** 
 This resources contains information about Discovery Lab policies, operating guidelines for instruments/equipment, and tips and tricks for working in the Lab's different Technical Spaces.
+
+## **Discovery Lab Technical Spaces**
+Below are links to pages for each Discovery Lab Technical Space.
+* Microscopy Room
+* [Instrument Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Instrument-Lab)
+* Printing Lab
+* [Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)
+* Fabrication Lab
+* Data Analytics Space
+* Wet Labs
+* "Dirty Lab"
 
 ## _**Key Operational Policies**_
 The Discovery Lab team works hard to ensure that the lab is a supportive, safe, and productive space for all users. **Always follow any instructions provided by Peer Leaders and/or members of the Discovery Lab Leadership Team**
