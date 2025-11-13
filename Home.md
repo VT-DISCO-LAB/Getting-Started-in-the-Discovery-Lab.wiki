@@ -6,9 +6,9 @@ This resources contains information about Discovery Lab policies, operating guid
 
 ## **Discovery Lab Technical Spaces**
 Below are links to pages for each Discovery Lab Technical Space.
-* Microscopy Room
+* [Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)
 * [Instrument Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Instrument-Lab)
-* Printing Lab
+* [Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)
 * [Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)
 * Fabrication Lab
 * Data Analytics Space
