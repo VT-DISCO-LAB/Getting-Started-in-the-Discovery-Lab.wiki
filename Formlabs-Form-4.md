@@ -2,6 +2,9 @@ The Formlabs Form 4 is a large-format SLA printer that is ideally suited for hig
 
 SLA (Stereolithography) printers use a laser to cure a liquid resin into solid parts. This allows for high-resolution prints with great detail. Prints that are made with SLA printers require a post-processing step to remove excess resin and cure the part.
 
+## When to Use
+The Form 4 is ideal for high-detail prints, printing small parts, and/or model production
+
 ## Specifications
 * **Build Volume:** 20.0 x 12.5 x 21.0 cm
 * **Layer Height:** 25–200 µm
