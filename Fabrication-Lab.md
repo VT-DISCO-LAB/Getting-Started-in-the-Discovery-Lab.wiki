@@ -1,0 +1,1 @@
+The Fabrication Lab located in 140D, contains soldering stations, power supplies, and materials needed for “Dry” assembly.
