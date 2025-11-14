@@ -11,7 +11,7 @@ Below are links to pages for each Discovery Lab Technical Space.
 * [Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)
 * [Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)
 * [Fabrication Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Fabrication-Lab)
-* [Data Analytics Space] (https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)
+* [Data Analytics Space](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)
 * [Wet Labs](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Wet-Labs) 
 * ["Dirty Lab"](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/%22Dirty%22-Lab)
 
