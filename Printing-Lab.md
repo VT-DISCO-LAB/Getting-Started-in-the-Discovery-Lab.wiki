@@ -1,3 +1,5 @@
+
+
 The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping, generating complex geometries for precise manipulation of fluids, or manufacturing printed circuit boards. 
 
 ## Available Equipment
@@ -21,8 +23,22 @@ Before printing, you need a model to be printed. There are a wide variety of res
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
 
 ## Preparing your Print
-**File Format**| In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models
+**File Format**| In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with printing your model.
+
+**Printing Material**| We use resin exclusively purchased in house. We are unable to use personal/lab provided printing material.
+
+### SLA Printing
+* We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
+* After slicing is completed, you will have an opportunity to preview your print - estimated printing time, estimated material usage, notification of any supports that might be needed. Before starting a print, we will make sure it falls with our limits!
+  * Printing Time |
+  * Print Volume |
+  * Print Queue | 
+
+### Microfluidics Printing
+
 
 ## Printing
+Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
 ## Post-Processing
+Post processing is required for prints using the Discovery Lab's SLA and microfluidics printer. Prost-processing may include curing, removing supports, etc. A Discover Lab Peer Leader will assist you with curing prints.
