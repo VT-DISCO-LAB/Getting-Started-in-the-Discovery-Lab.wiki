@@ -5,7 +5,7 @@ The Printing Lab is outfitted with the equipment and materials you need for rapi
 ## Available Equipment
 * [SLA Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
-* CNC Mill | Nomad 3 Benchtop CNC Mill
+* [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
 
 ## 3D Model Design
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
