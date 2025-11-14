@@ -1,4 +1,4 @@
-
+![Photo of the Discovery Lab's Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)
 
 The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping, generating complex geometries for precise manipulation of fluids, or manufacturing printed circuit boards. 
 
