@@ -16,7 +16,10 @@ Below are links to pages for each Discovery Lab Technical Space.
 * ["Dirty Lab"](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/%22Dirty%22-Lab)
 
 ## _**Key Operational Policies**_
-The Discovery Lab team works hard to ensure that the lab is a supportive, safe, and productive space for all users. **Always follow any instructions provided by Peer Leaders and/or members of the Discovery Lab Leadership Team**
+The Discovery Lab team works hard to ensure that the lab is a supportive, safe, and productive space for all users. 
+
+**Always follow any instructions provided by Peer Leaders and/or members of the Discovery Lab Leadership Team**
+
 **ASK QUESTIONS! IF YOU ARE EVERY UNSURE ABOUTE SOMETHING, PLEASE REACH OUT TO A PEER LEADER OR A MEMBER OF THE DISCOVERY LAB LEADERSHIP TEAM**
 
 ### **Food + Drink**
@@ -31,6 +34,8 @@ Phones and electronic devices (laptops, etc.) are allowed in the Discovery Lab. 
 Student storage lockers are located in the Student Storage Area (Room 140C1) are restricted to use by students working on Discovery Lab undergraduate research experiences, students registered for class hosted by the Discovery Lab, or workshop participants.
 
 ### **Clean-Up**
-Discovery Lab users are responsible for cleaning up their work areas and/or equipment after they finish their work. Everything should be returned to just as it was when they arrived. **NEVER LEAVE A TECHNICAL SPACE IN THE DISCOVERY LAB WITHOUT CLEANING UP AFTER YOURSELF**. 
+Discovery Lab users are responsible for cleaning up their work areas and/or equipment after they finish their work. Everything should be returned to just as it was when they arrived. 
+
+**NEVER LEAVE A TECHNICAL SPACE IN THE DISCOVERY LAB WITHOUT CLEANING UP AFTER YOURSELF**. 
 
 
