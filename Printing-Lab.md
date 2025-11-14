@@ -4,7 +4,7 @@ The Printing Lab is outfitted with the equipment and materials you need for rapi
 
 ## Available Equipment
 * [SLA Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
-* Microfluidics Printer | CADworks H-Series
+* [Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * CNC Mill | Nomad 3 Benchtop CNC Mill
 
 ## 3D Model Design
