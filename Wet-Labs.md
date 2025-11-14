@@ -12,3 +12,6 @@ The all-purpose wet labs in 140A and 140C4 contain everything you need for exper
 | Benchtop Autoclave|  Content Cell   |  Wet Lab #1 (RM 140A) | 1 | ![Benchtop Autoclave](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Wet%20Lab_Benchtop%20Autoclave%20Small.jpeg) |
 | Spin Coater |  Content Cell   |  Wet Lab #2 (RM 140C4) | 1 | ![Spincoater](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Wet%20Lab_Spin%20Coater%20Small.jpeg) |
 | Tabletop Plasma Cleaner |  Content Cell   |  Wet Lab #1 (RM 140A) | 1 | ![Tabletop Plasma Cleaner](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Wet%20Lab_Tabletop%20Plasma%20Cleaner%20Small.jpeg) |
+| Peristaltic Pumps | Content Cell | Wet Lab #1 (RM 140A) | ? | ![alt](url) |
+| Syringe Pumps | Content Cell | Wet Lab #1 (RM 140A) | ? | ![Syringe Pump](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Wet%20Lab_Single-Syringe%20Pump%20Small.jpeg)
+
