@@ -12,8 +12,8 @@ Below are links to pages for each Discovery Lab Technical Space.
 * [Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)
 * [Fabrication lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Fabrication-Lab)
 * Data Analytics Space
-* Wet Labs
-* "Dirty Lab"
+* [Wet Labs](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Wet-Labs) 
+* ["Dirty Lab"](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/%22Dirty%22-Lab)
 
 ## _**Key Operational Policies**_
 The Discovery Lab team works hard to ensure that the lab is a supportive, safe, and productive space for all users. **Always follow any instructions provided by Peer Leaders and/or members of the Discovery Lab Leadership Team**
