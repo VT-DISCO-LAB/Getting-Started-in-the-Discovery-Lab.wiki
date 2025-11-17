@@ -7,10 +7,10 @@ The following is available in the Fabrication Lab. We do not sell electronics pa
 
 | Name     | Description |   Qty | Image |
 | :---:    |  :---       | :---: | :---: |
-| RIGOL DHO 4804 800MHz Digital Oscillioscope | Visualize and analyze signals and waveforms of electronic systems | ? | ![Oscilloscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Oscilloscope%20Small.jpeg) |
-| RIGOL DM3068 Digital Multimeter | Test your prototype circuits/electronics. Measure voltage, current, and resistance. | ? | ![Multimeter](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Multimeter%20Small.jpeg) |
-| RIGOL DSA 815-TG Spectrum Analyzer | Visualize and analyze the power of a signal | ? |![Spectrum Analyzer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Spectrum%20Analyzer%20Small.jpeg)
-| RIGOL DG2102 Waveform Generator | Produce precise and repeatable waveforms essential for testing and designing circuits or analyzing signals | ? | ![Waveform Generator](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Waveform%20Generator%20Small.jpeg) |
-| RIGOL DP832 Power Supply | Poweryour prototype electronic systems | ? | ![Power Supply](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabriction%20Lab_Power%20Supply%20Small.jpeg)
+| RIGOL DHO 4804 800MHz Digital Oscillioscope | Visualize and analyze signals and waveforms of electronic systems | 1 | ![Oscilloscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Oscilloscope%20Small.jpeg) |
+| RIGOL DM3068 Digital Multimeter | Test your prototype circuits/electronics. Measure voltage, current, and resistance. | 1 | ![Multimeter](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Multimeter%20Small.jpeg) |
+| RIGOL DSA 815-TG Spectrum Analyzer | Visualize and analyze the power of a signal | 1 |![Spectrum Analyzer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Spectrum%20Analyzer%20Small.jpeg)
+| RIGOL DG2102 Waveform Generator | Produce precise and repeatable waveforms essential for testing and designing circuits or analyzing signals | 1 | ![Waveform Generator](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Waveform%20Generator%20Small.jpeg) |
+| RIGOL DP832 Power Supply | Poweryour prototype electronic systems | 2 | ![Power Supply](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabriction%20Lab_Power%20Supply%20Small.jpeg)
 | Microcontrollers | Digital computer systems that help operate larger devices | ? | ![alt](url) |
 | PalmSens Electrochemical Detector | Perform various electrochemical techniques | 1 | ![Electrochemical Detector](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Electrochemical%20Detector%20Small.jpeg)
