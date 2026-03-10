@@ -25,7 +25,8 @@ Before printing, you need a model to be printed. There are a wide variety of res
 ## Preparing your Print
 **File Format**| In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with preparing your print.
 
-**Printing Material**| Currently, we stock the following resins that are available to Discovery Lab users.
+**Printing Material**| Currently, we stock the following resins that are available to Discovery Lab users. For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). For our SLA printer, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project.
+
 | SLA Printer Resins  | DLP Printer Resins |
 | --------------------| ------------------ |
 | [White Resin V5](https://formlabs.com/store/materials/white-resin/)     | [Clear Photopolymer Resin](https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| 
