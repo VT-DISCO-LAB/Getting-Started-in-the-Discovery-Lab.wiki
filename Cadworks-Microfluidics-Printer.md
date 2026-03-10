@@ -3,6 +3,8 @@
 ## When to Use
 Our Cadworks DLP 3D printer is able to create precise and high-resolution parts/chips for microfluidics. Two types of resins are available to Discovery Lab Users - "Mastermold" for PDMS part fabrication and "clear" for encapsulated device fabrication.
 
+The Discovery Lab's Formlabs Form 4 SLA printer is able to handle the manufacture of light-duty microfluidics. **HOWEVER** the Cadworks DLP printer is able to producer higher resolution materials and the resins use have lower viscosity and able to produce parts with smoother surfaces.
+
 ## Specifications
 * **Build Volume:** 110 (length) x 62 (width) x 120 (height) mm
 * **Suggested Part Aspect Ration** 5:1 (add outside corner fillets if working at/near/above this value)
