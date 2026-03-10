@@ -43,7 +43,7 @@ Structures with lower aspect ratios are prone to collapse.  If a feature is wide
 
 If you don’t have any real constraints, a great place to start is channels that are 100 um wide by 20 um tall.
 
-### **All devices must be designed with a border indicating where the chip should be cut**. NOTE: For PDMS manufacture, you mush have a minimum of 2-3mm between the part/chip and where you will cut.
+### **All devices must be designed with a border indicating where the chip should be cut** NOTE: For PDMS manufacture, you mush have a minimum of 2-3mm between the part/chip and where you will cut.
 
 ### **Consider the size of your substrate** Make sure that your designs fit within your substrate (microscope slide, coverslips, etc.) and leave a minimum of 1-2 mm gap  to the edge of each substrate. You can have a construction layer dedicated to the substrates.
 
