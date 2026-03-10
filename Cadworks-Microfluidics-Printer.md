@@ -15,4 +15,4 @@
 "[Mastermold](https://cadworks3d.com/pdms-master-mold-3d-printing-microfluidics-devices/)" for PDMS molding applications, "[Clear](https://cadworks3d.com/clear-encapsulated-device/)" for direct-use microfluidic applications (biocompatible, inert under florescent light)
 
 ## Additional Resources
-* "[Information from the Manufacturer] (https://cadworks3d.com/)"
+* "[Information from the Manufacturer](https://cadworks3d.com/)"
