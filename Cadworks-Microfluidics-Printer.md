@@ -30,5 +30,11 @@ The resin is also specifically developed for maximum biocompatibility, and optic
 ## Design Resources
 **Designing for DLP Printing** 
 
+**Part / Chip Thickness**
+DLP prints are best kept small to small/medium scale, with wall thicknesses between 1-5mm. Thicker parts may result in surface imperfections like rashing or ragging and can lead to dimensional inconsistencies. A minimum wall thickness of 0.5mm is recommended to ensure structural integrity.
+
+**Support Structure**
+Parts can be, and are typically printed directly on the build plate but they may also be elevated using support structures. Printing directly on the build plate will usually cause a subtle defect at the outside edge along the base known as "elephant’s foot." Support structures are necessary for stabilizing parts with overhangs during printing (much like SLA/MSLA). The contact points of the supports may leave small defects that can be sanded down for a smooth finish.
+
 ## Additional Resources
 * "[Information from the Manufacturer](https://cadworks3d.com/)"
