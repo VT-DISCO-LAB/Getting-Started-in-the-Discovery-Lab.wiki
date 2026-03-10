@@ -7,7 +7,19 @@ The Discovery Lab's Formlabs Form 4 SLA printer is able to handle the manufactur
 
 The DLP Printer is ideal for prototyping high-resolution printing of micro-sized features and "[lab-on-a-chip systems](https://link.springer.com/rwe/10.1007/978-3-540-29857-1_19)".
 
-## Specifications
+### Benefits of the Discovery Lab's DLP Printer
+* High Resolution and detail
+* Produces smooth surface parts / chips
+* Produces optically clear prints
+* Produces fully solid parts
+* Can print small and precise small-diameter channels with high aspect ratios
+* Purpose-build for micro fluidics work
+
+### Weaknesses
+* Higher costs for materials
+* CADworks two proprietary resins are the only material options
+
+## Printer Specifications
 * **Build Volume:** 110 (length) x 62 (width) x 120 (height) mm
 * **Suggested Part Aspect Ration** 5:1 (add outside corner fillets if working at/near/above this value)
 * **Pixel Size** 40µm native, 28.5µm dynamic
@@ -28,9 +40,17 @@ This resin is specially formulated with low viscosity for easy drainage of enclo
 The resin is also specifically developed for maximum biocompatibility, and optical clarity.  The material is also inert under florescent lighting.
 
 ## Design Resources
-Designing for DLP Printing
+Looking for more guidance on how to get started designing your part / chip? "[This video from Parallel Fluidics](https://www.youtube.com/watch?v=jdSIKEKKLR4&t=94s)" gives a comprehensive overview on how to design a part / chip in Solidworks CAD.
+
+
+## Tips for Microfluidic Part / Chip Design
 ### **Templates to get you started**
 We recommend that you select one of these files to get started with your design. 
+*
+*
+*
+*
+
 ### **Standardize part input/output holes to access the flow and control channels punchers**
 Fluids and control pressures are introduced by pushing either steel pins + Tygon tubing or PEEK/PE tubing into inlet/outlet holes. 20 gauge holes are standard (0.66 mm diameter, 1 mm radial channel “wagon wheel” design in AutoCAD). Use small (0.3 mm diameter) holes without “wagon wheel” if you want to introduce or collect stuff (beads, cells, worms). 
 
