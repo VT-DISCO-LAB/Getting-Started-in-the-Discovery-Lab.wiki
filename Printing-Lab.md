@@ -23,9 +23,16 @@ Before printing, you need a model to be printed. There are a wide variety of res
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
 
 ## Preparing your Print
-**File Format**| In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with printing your model.
+**File Format**| In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with preparing your print.
 
-**Printing Material**| We use resin exclusively purchased in house. We are unable to use personal/lab provided printing material.
+**Printing Material**| Currently, we stock the following resins that are available to Discovery Lab users.
+| SLA Printer Resins  | DLP Printer Resins |
+| --------------------| ------------------ |
+| White Resin V5     | Clear Photopolymer Resin|
+| Black Resin V5     | [Content Cell] (https://cadworks3d.com/3d-materials/clear-encapsulated-device/)  |
+| Clear Resin V5     | [Master Mold for PDMS] (https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/) |
+| Fast Model Resin   |
+| Flexible 80A Resin |
 
 ### SLA Printing
 * We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
