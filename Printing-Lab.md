@@ -1,11 +1,18 @@
 ![Photo of the Discovery Lab's Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)
 
-The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping, generating complex geometries for precise manipulation of fluids, or manufacturing printed circuit boards. 
+The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping and/or generating complex geometries for precise manipulation of fluids. The information below, provides an overview of the advantages and disadvantages of the Discovery Lab's 3D printing equipment and additional resources.
 
 ## Available Equipment
-* [SLA Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
-* [Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
+* [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
+* [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
+
+## Comparison of Available Printing Equipment
+| Printing Technology  | Material Strength | Accuracy | Geometric Freedom | Relative Cost |
+| ---------------------| ------------------| -------- | ----------------- | ------------- | 
+| SLA Printer | Excellent | Very Good | Good | $$ - $$$$$* |
+| DLP Printer | Good | Excellent | Good | $$$$ |
+*Cost depends on material (resin) selection
 
 ## 3D Model Design
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
@@ -34,6 +41,19 @@ Before printing, you need a model to be printed. There are a wide variety of res
 | [Clear Resin V5](https://formlabs.com/store/materials/clear-resin/)     |  
 | [Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)   |
 | [Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/) |
+
+**Printing Material Comparison**
+| ------------------- | SLA - Resin| DLP - Resin for uFluidics | 
+| ------------------- | ------------------ |------------------ |
+| Economical Material | 
+| Translucent Option  |
+| Clear Option        |
+| Chemical Resistance | 
+| Bicompatible Option |
+| Autoclave Compatibility |
+| High Temperature Stability Option |
+| Liquid Tight / Non-porous |
+| High Resolution | 
 
 ### SLA Printing
 * We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
