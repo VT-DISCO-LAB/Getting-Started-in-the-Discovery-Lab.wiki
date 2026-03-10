@@ -38,7 +38,7 @@ Fluids and control pressures are introduced by pushing either steel pins + Tygon
 ### **Remember the 1 to 10 rule
 Channels in microfluidic parts/chips are typically rectangular cross sections - 10µm deep, 100s of µm wide, and 1000s µm long.
 
-### **Keep structures to an aspect ratio no lower than 1:10 (height : width)
+### **Keep structures to an aspect ratio no lower than 1:10 (height : width)**
 Structures with lower aspect ratios are prone to collapse.  If a feature is wider than this design rule permits, support posts must be added to ensure the aspect ratio is no lower than 1:10 in between posts (i.e. posts every 100um for a 10um high structure). If your device does not call for valves (i.e. it is a simple single layer device), it is not as prone to collapses and lower aspect ratio can be used.
 
 If you don’t have any real constraints, a great place to start is channels that are 100 um wide by 20 um tall.
