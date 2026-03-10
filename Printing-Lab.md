@@ -28,7 +28,7 @@ Before printing, you need a model to be printed. There are a wide variety of res
 **Printing Material**| Currently, we stock the following resins that are available to Discovery Lab users.
 | SLA Printer Resins  | DLP Printer Resins |
 | --------------------| ------------------ |
-| [White Resin V5] (     | [Clear Photopolymer Resin] (https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| 
+| [White Resin V5] (https://formlabs.com/store/materials/white-resin/)     | [Clear Photopolymer Resin] (https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| 
 | [Black Resin V5] (https://formlabs.com/store/materials/black-resin/)    | [Master Mold for PDMS] (https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/) |  
 | [Clear Resin V5] (https://formlabs.com/store/materials/clear-resin/)     |  
 | [Fast Model Resin] (https://formlabs.com/store/materials/fast-model-resin/)   |
