@@ -40,7 +40,10 @@ This resin is specially formulated with low viscosity for easy drainage of enclo
 The resin is also specifically developed for maximum biocompatibility, and optical clarity.  The material is also inert under florescent lighting.
 
 ## Design Resources
-Looking for more guidance on how to get started designing your part / chip? "[This video from Parallel Fluidics](https://www.youtube.com/watch?v=jdSIKEKKLR4&t=94s)" gives a comprehensive overview on how to design a part / chip in Solidworks CAD.
+* Looking for more guidance on how to get started designing your part / chip? "[This video from Parallel Fluidics](https://www.youtube.com/watch?v=jdSIKEKKLR4&t=94s)" gives a comprehensive overview on how to design a part / chip in Solidworks CAD.
+
+*[3DuF] (https://3duf.org/) is an open-source web-based design tool for microfluidics design. 
+
 
 ## Tips for Microfluidic Part / Chip Design
 ### **Templates to get you started**
