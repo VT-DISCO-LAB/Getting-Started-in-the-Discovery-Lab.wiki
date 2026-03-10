@@ -35,7 +35,7 @@ We recommend that you select one of these files to get started with your design.
 Fluids and control pressures are introduced by pushing either steel pins + Tygon tubing or PEEK/PE tubing into inlet/outlet holes. 20 gauge holes are standard (0.66 mm diameter, 1 mm radial channel “wagon wheel” design in AutoCAD). Use small (0.3 mm diameter) holes without “wagon wheel” if you want to introduce or collect stuff (beads, cells, worms). 
 
 **Have a minimum of 2 mm between inputs and outputs. 
-### **Remember the 1 to 10 rule
+### **Remember the 1 to 10 rule**
 Channels in microfluidic parts/chips are typically rectangular cross sections - 10µm deep, 100s of µm wide, and 1000s µm long.
 
 ### **Keep structures to an aspect ratio no lower than 1:10 (height : width)**
