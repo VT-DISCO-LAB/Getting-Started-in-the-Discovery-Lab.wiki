@@ -34,7 +34,7 @@ Before printing, you need a model to be printed. There are a wide variety of res
 | [Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)   |
 | [Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/) |
 
-[GitHub Docs](https://docs.github.com)
+
 
 ### SLA Printing
 * We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
