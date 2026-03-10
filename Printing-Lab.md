@@ -28,11 +28,11 @@ Before printing, you need a model to be printed. There are a wide variety of res
 **Printing Material**| Currently, we stock the following resins that are available to Discovery Lab users.
 | SLA Printer Resins  | DLP Printer Resins |
 | --------------------| ------------------ |
-| [White Resin V5] (https://formlabs.com/store/materials/white-resin/)     | [Clear Photopolymer Resin] (https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| 
-| [Black Resin V5] (https://formlabs.com/store/materials/black-resin/)    | [Master Mold for PDMS] (https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/) |  
-| [Clear Resin V5] (https://formlabs.com/store/materials/clear-resin/)     |  
-| [Fast Model Resin] (https://formlabs.com/store/materials/fast-model-resin/)   |
-| [Flexible 80A Resin] (https://formlabs.com/store/materials/flexible-80a-resin/) |
+| [White Resin V5](https://formlabs.com/store/materials/white-resin/)     | [Clear Photopolymer Resin](https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| 
+| [Black Resin V5](https://formlabs.com/store/materials/black-resin/)    | [Master Mold for PDMS](https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/) |  
+| [Clear Resin V5](https://formlabs.com/store/materials/clear-resin/)     |  
+| [Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)   |
+| [Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/) |
 
 ### SLA Printing
 * We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
