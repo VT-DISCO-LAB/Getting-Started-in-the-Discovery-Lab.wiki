@@ -39,7 +39,11 @@ The Form 4 is ideal for high-detail prints, printing small parts, and/or model p
 *The Discovery Lab's SLA printer is able to print third-party resins and prototype photopolymer resins.
 
 ## Design Resources
-* [Formlabs design guide for 3D models](https://support.formlabs.com/s/article/Design-specifications-for-3D-models-Form-4-generation?language=en_US)
+* [Formlabs design specifications](https://support.formlabs.com/s/article/Design-specifications-for-3D-models-Form-4-generation?language=en_US)
+* [Preparing a valid model for PreForm](https://support.formlabs.com/s/article/Preparing-valid-model-PreForm?language=en_US)
+* [Using the Formlabs texture engine](https://support.formlabs.com/s/article/Preparing-valid-model-PreForm?language=en_US)
+* [Hollowing models in PreForm](https://support.formlabs.com/s/article/Hollowing-models-in-PreForm?language=en_US)
+* [Additional PreForm design resources](https://support.formlabs.com/s/topic/0TOUO0000001auJ4AQ/software-form-4?language=en_US)
 
 ## Additional Resources
 * [Formlabs Form 4 Support](https://support.formlabs.com/s/topic/0TOUO0000001asf4AA/form-4?language=en_US)
