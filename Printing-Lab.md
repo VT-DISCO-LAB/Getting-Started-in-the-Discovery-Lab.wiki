@@ -2,10 +2,12 @@
 
 The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping and/or manufacturing parts with complex geometries for precise manipulation of fluids. The information below, provides an overview of the advantages and disadvantages of the Discovery Lab's 3D printing equipment and additional resources.
 
+
 ## Available Equipment
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
+
 
 ### Comparison of Available Printing Equipment
 | Printing Technology  | Material Strength | Accuracy | Geometric Freedom | Relative Cost |
@@ -15,13 +17,16 @@ The Printing Lab is outfitted with the equipment and materials you need for rapi
 
 *Cost depends on material (resin) selection
 
+
 ## 3D Model Design
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
+
 
 ### Resources for Finding Models
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
+
 
 ### Resources for Designing Models
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
@@ -30,8 +35,10 @@ Before printing, you need a model to be printed. There are a wide variety of res
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
 
+
 ## Preparing your Print
 **File Format** | In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with preparing your print.
+
 
 **Printing Material** | Currently, we stock the following resins that are available to Discovery Lab users. For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). For our SLA printer, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project.
 
@@ -43,30 +50,21 @@ Before printing, you need a model to be printed. There are a wide variety of res
 | [Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)   |
 | [Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/) |
 
-**Printing Material Comparison**
-| ------------------- | SLA - Resin| DLP - Resin for uFluidics | 
-| ------------------- | ------------------ |------------------ |
-| Economical Material | 
-| Translucent Option  |
-| Clear Option        |
-| Chemical Resistance | 
-| Bicompatible Option |
-| Autoclave Compatibility |
-| High Temperature Stability Option |
-| Liquid Tight / Non-porous |
-| High Resolution | 
 
 ### SLA Printing
 * We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
 * After slicing is completed, you will have an opportunity to preview your print - estimated printing time, estimated material usage, notification of any supports that might be needed. Before starting a print, we will make sure it falls with our limits!
 
+
 ### DLP / Microfluidics Printing
 * The Discovery Lab's Digital Light Processing (DLP) Printer is purpose-build for microfluidic part / chip manufacturing. Utilization of the DLP is restricted to trained and approved Lab users. 
+
 
 ## Printing
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
 NOTE: For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer, you are able to process and initiate your print without a Discovery Lab Peer Leader
+
 
 ## Post-Processing
 Post processing is required for prints using the Discovery Lab's SLA and microfluidics printer. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with curing prints.
