@@ -44,6 +44,8 @@ The Formlabs Form 4 uses inverted SLA for the build process. This means that the
 *The Discovery Lab's SLA printer is able to print third-party resins and prototype photopolymer resins.
 
 ## Design Resources
+In general, for SLA prints it is best to keep parts small with a maximum wall thickness of 5-10mm. On the Form 4, parts that have a wall thickness greater than 10mm are possible, but the final print may have a poor exterior surface finish. More detailed information on design specifications is below.
+
 * [Formlabs design specifications](https://support.formlabs.com/s/article/Design-specifications-for-3D-models-Form-4-generation?language=en_US)
 * [Preparing a valid model for PreForm](https://support.formlabs.com/s/article/Preparing-valid-model-PreForm?language=en_US)
 * [Using the Formlabs texture engine](https://support.formlabs.com/s/article/Preparing-valid-model-PreForm?language=en_US)
