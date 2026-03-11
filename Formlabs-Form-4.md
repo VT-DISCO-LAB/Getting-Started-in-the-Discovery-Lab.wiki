@@ -12,7 +12,9 @@ The Form 4 is ideal for high-detail prints, printing small parts, and/or model p
 * **X-Y Resolution:** 50 µm with pre-tuned anti-aliasing for subpixel resolution
 * **Smallest Feature:** ~50 µm
 * **Layer Height:** 25–200 µm
-* **Typical Print Speed**
+* **Available Materials:** Total of 38 Formlabs materials, including 15 biocompatible, or third-party materials using [Open Platform.](https://formlabs.com/materials/open-platform/)
+* **Stocked Materials:** White V5, Black V5, Clear V5, Fast Model, Flexible 80A
+* **Typical Print Speed:**
   * Average - 40 mm/hour (across all materials)
   * Range - 16-50 mm/hour (depending on the material)
 * **Technology:** MSLA, 405 nm LFD (Low-Force Display)
@@ -27,6 +29,7 @@ The Form 4 is ideal for high-detail prints, printing small parts, and/or model p
 * Smooth surface finish
 * Translucent (clear with polishing) material options
 * Wide range of material options, including biocompatible, flexible, and autoclavable options
+
 ### Weaknesses
 * Higher material costs (in comparison to other printing techniques)
 * Greater processing costs and time
