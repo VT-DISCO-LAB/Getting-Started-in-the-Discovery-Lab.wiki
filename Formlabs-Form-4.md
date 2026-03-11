@@ -7,7 +7,7 @@ SLA (Stereolithography) printers use a laser to cure a liquid resin into solid p
 ## When to Use
 The Form 4 is ideal for high-detail prints, printing small parts, and/or model production
 
-##How does SLA printing work?
+## How does SLA printing work?
 The Formlabs Form 4 uses inverted SLA for the build process. This means that the part is drawn from a vat of liquid resin.
 
 ![Graphic depicting how inverted SLA printing works. Different pieces of the Formlabs Form 4 are marked with numbers](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Inverted%20SLA%20Graphic.jpg)
