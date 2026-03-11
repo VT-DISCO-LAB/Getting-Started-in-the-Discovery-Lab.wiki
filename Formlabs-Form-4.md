@@ -1,4 +1,4 @@
-![Photo of Formlab Form 4 Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_SLA%20Printer%20Medium.jpeg)
+![[Photo of Formlab Form 4 Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_SLA%20Printer%20Medium.jpeg)]
 
 The Formlabs Form 4 is a large-format SLA printer that is ideally suited for high-resolution printing. With Formlabs' Low force Display (LFD) Print engine, the Form 4 delivers speed, resolution, and reliability.
 
