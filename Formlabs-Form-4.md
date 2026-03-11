@@ -38,5 +38,7 @@ The Form 4 is ideal for high-detail prints, printing small parts, and/or model p
 
 *The Discovery Lab's SLA printer is able to print third-party resins and prototype photopolymer resins.
 
+## Design Resources
+
 ## Additional Resources
 * [Formlabs Form 4 Support](https://support.formlabs.com/s/topic/0TOUO0000001asf4AA/form-4?language=en_US)
