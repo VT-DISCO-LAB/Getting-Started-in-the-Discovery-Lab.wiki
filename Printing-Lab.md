@@ -1,13 +1,13 @@
 ![Photo of the Discovery Lab's Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)
 
-The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping and/or generating complex geometries for precise manipulation of fluids. The information below, provides an overview of the advantages and disadvantages of the Discovery Lab's 3D printing equipment and additional resources.
+The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping and/or manufacturing parts with complex geometries for precise manipulation of fluids. The information below, provides an overview of the advantages and disadvantages of the Discovery Lab's 3D printing equipment and additional resources.
 
 ## Available Equipment
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
 
-## Comparison of Available Printing Equipment
+### Comparison of Available Printing Equipment
 | Printing Technology  | Material Strength | Accuracy | Geometric Freedom | Relative Cost |
 | ---------------------| ------------------| -------- | ----------------- | ------------- | 
 | SLA Printer | Excellent | Very Good | Good | $$ - $$$$$* |
