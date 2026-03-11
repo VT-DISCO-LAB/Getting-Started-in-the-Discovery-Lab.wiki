@@ -12,6 +12,7 @@ The Printing Lab is outfitted with the equipment and materials you need for rapi
 | ---------------------| ------------------| -------- | ----------------- | ------------- | 
 | SLA Printer | Excellent | Very Good | Good | $$ - $$$$$* |
 | DLP Printer | Good | Excellent | Good | $$$$ |
+
 *Cost depends on material (resin) selection
 
 ## 3D Model Design
