@@ -23,7 +23,7 @@ The Form 4 is ideal for high-detail prints, printing small parts, and/or model p
 31-80 mm features: ±0.2% (lower limit: ±0.06 mm)
 81-150 mm features: ±0.3% (lower limit: ±0.15 mm)
 
-## Strengths and Weaknesses of Printing Equipment
+## Strengths and Weaknesses of SLA Printing
 ### Strengths
 * High resolution and detail
 * Smooth surface finish
