@@ -1,4 +1,4 @@
-![[Photo of Formlab Form 4 Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_SLA%20Printer%20Medium.jpeg)](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
+![Photo of Formlab Form 4 Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_SLA%20Printer%20Medium.jpeg)](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 
 The Formlabs Form 4 is a large-format SLA printer that is ideally suited for high-resolution printing. With Formlabs' Low force Display (LFD) Print engine, the Form 4 delivers speed, resolution, and reliability.
 
@@ -10,7 +10,7 @@ The Form 4 is ideal for high-detail prints, printing small parts, and/or model p
 ##How does SLA printing work?
 The Formlabs Form 4 uses inverted SLA for the build process. This means that the part is drawn from a vat of liquid resin.
 
-[! [Graphic depicting how inverted SLA printing works. Different pieces of the Formlabs Form 4 are marked with numbers](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Inverted%20SLA%20Graphic.jpg)
+![Graphic depicting how inverted SLA printing works. Different pieces of the Formlabs Form 4 are marked with numbers](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Inverted%20SLA%20Graphic.jpg)
 
 ## Specifications
 * **Build Volume:** 200 x 125 x 210 cm
