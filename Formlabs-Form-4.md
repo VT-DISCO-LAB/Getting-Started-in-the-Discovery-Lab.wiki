@@ -4,9 +4,6 @@ The Formlabs Form 4 is a large-format SLA printer that is ideally suited for hig
 
 SLA (Stereolithography) printers use a laser to cure a liquid resin into solid parts. This allows for high-resolution prints with great detail. If you need high material strength and print accuracy SLA is the technique for you. Prints that are made with SLA printers require a post-processing step to remove excess resin and cure the part.
 
-## When to Use
-The Form 4 is ideal for high-detail prints, printing small parts, and/or model production
-
 ## How does SLA printing work?
 The Formlabs Form 4 uses inverted SLA for the build process. This means that the part is drawn from a vat of liquid resin.
 
