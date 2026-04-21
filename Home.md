@@ -13,7 +13,6 @@ Below are links to pages for each Discovery Lab Technical Space.
 |![Photo of the Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)|[Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)|
 |![Photo of the Circuit Build Room](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Circuit%20Build%20Room%20Website%20Section%20Banner.jpeg)|[Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)|
 |![Photo of the Fabrication Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab%20Website%20Section%20Banner%20Medium.jpeg)|[Fabrication Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Fabrication-Lab)
-
-* ![Data Analytics Space](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)
-* ![Wet Labs](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Wet-Labs) 
-* !["Dirty Lab"](Dirty Lab Website Section Banner Medium.jpeg)
+|![Photo of Data Analytics Space](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Data%20Analytics%20Space_Website%20Section%20Banner%20Medium.jpeg)|[Data Analytics Space](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)|
+|![Photo of Wet Lab 1](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Wet%20Lab_Website%20Section%20Banner%20Medium.jpeg)|[Wet Labs](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Wet-Labs)|
+|![Photo of the Dirty Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Dirty%20Lab%20Website%20Section%20Banner%20Medium%20Medium.jpeg)|["Dirty Lab"](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/%22Dirty%22-Lab)|
