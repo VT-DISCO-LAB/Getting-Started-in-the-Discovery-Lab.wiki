@@ -5,7 +5,7 @@ Welcome to the Discovery Lab Wiki, where users can access key resources and info
 This resources contains information about Discovery Lab policies, operating guidelines for instruments/equipment, and tips and tricks for working in the Lab's different Technical Spaces.
 
 ## **Discovery Lab Technical Spaces**
-Below are links to pages for each Discovery Lab Technical Space.
+Below are links to additional information for each Discovery Lab Technical Space.
 | Photo | Informational Link |
 | ----- | ------------------ |
 |![Photo of the microscopy room](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room%20Website%20Section%20Banner%20Medium.jpeg)|[Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)|
