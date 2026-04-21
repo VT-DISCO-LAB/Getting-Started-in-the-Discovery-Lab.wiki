@@ -9,12 +9,11 @@ Below are links to pages for each Discovery Lab Technical Space.
 | Photo | Informational Link |
 | ----- | ------------------ |
 |![Photo of the microscopy room](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room%20Website%20Section%20Banner%20Medium.jpeg)|[Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)|
-|![Photo of the Instrument Lab](Instrument Lab Website Section Banner Medium.jpeg)|[Instrument Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Instrument-Lab)|
+|![Photo of the Instrument Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Instrument%20Lab%20Website%20Section%20Banner%20Medium.jpeg)|[Instrument Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Instrument-Lab)|
+|![Photo of the Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)|[Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)|
+|![Photo of the Circuit Build Room](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Circuit%20Build%20Room%20Website%20Section%20Banner.jpeg)|[Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)|
+|![Photo of the Fabrication Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab%20Website%20Section%20Banner%20Medium.jpeg)|[Fabrication Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Fabrication-Lab)
 
-
-[Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)
-* ![Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)
-* ![Fabrication Lab](Fabrication Lab Website Section Banner Medium.jpeg)
 * ![Data Analytics Space](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)
 * ![Wet Labs](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Wet-Labs) 
 * !["Dirty Lab"](Dirty Lab Website Section Banner Medium.jpeg)
