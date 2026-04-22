@@ -31,6 +31,10 @@ We have two Formlabs Form 4 Resin printers and offer most of [Formlabs Standard 
 **On-hand Materials:** Black v5, White v5, Clear v5, and Flexible 80A
 
 # Design Resources
+* [Formlabs Design Specifications for 3D Models](https://support.formlabs.com/s/article/Design-specifications-for-3D-models-Form-4-generation?language=en_US)
+* [Best Practices for Printing with the Form 4](https://support.formlabs.com/s/article/Best-practices-for-printing-with-Form-4-generation-printers?language=en_US)
+* [Formlabs Training Resources](https://support.formlabs.com/s/article/Form-4-and-Form-4L-generation-training?language=en_US)
 
 # Additional Resources
-
+* [Quick Start Guide](https://support.formlabs.com/s/article/Quick-Start-Guide-Form-4?language=en_US)
+* [Formlabs Form4 Printer Manua](https://media.formlabs.com/m/3e4df0e3abd6c913/original/-ENUS-Form-4-Manual.pdf)
