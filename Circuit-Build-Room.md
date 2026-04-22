@@ -2,16 +2,16 @@
 
 The Circuit Build Room is equipped with all the required materials/equipment for electrical/electronic design, prototyping, and testing
 
-#Circuit Build Room Equipment
+# Circuit Build Room Equipment
 The Circuit Build Room is outfitted with four (4) soldering work stations (including soldering iron, desoldering tool, and benchtop fume extractor)
 
 Oscilloscopes, Function Generators, Multimeters, and Power Supplies are also available for users to work with.
 
 The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One Conductive Ink Printer](https://www.voltera.io/products/v-one) designed for prototyping and assembling Printable Circuit Boards (PCBs).
 
-#Beginner Guides for Using Equipment
+# Beginner Guides for Using Equipment
 
-#Equipment Demo Videos
+# Equipment Demo Videos
 
 #Full List of Electronics Prototyping / Testing Equipment
 We do not sell electronics parts. If there is a specific part you need for your project, you will need to purchase that part directly from an online vendor.
