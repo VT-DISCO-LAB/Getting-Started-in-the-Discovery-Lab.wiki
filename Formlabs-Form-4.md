@@ -30,6 +30,11 @@ We have two Formlabs Form 4 Resin printers and offer most of [Formlabs Standard 
 **Available Materials:** Total of 38 Formlabs materials, including 15 biocompatible, or third-party materials using [Open Platform.](https://formlabs.com/materials/open-platform/) New materials being developed periodically. [See All Materials](https://formlabs.com/materials/?compatibilities%5B0%5D=form4b)
 **On-hand Materials:** Black v5, White v5, Clear v5, and Flexible 80A
 
+# Equipment
+## Formlabs Form 4 Printer
+## Formlabs Form Wash V2
+## Formlabs Form Cure V2 120V
+
 # Design Resources
 * [Formlabs Design Specifications for 3D Models](https://support.formlabs.com/s/article/Design-specifications-for-3D-models-Form-4-generation?language=en_US)
 * [Best Practices for Printing with the Form 4](https://support.formlabs.com/s/article/Best-practices-for-printing-with-Form-4-generation-printers?language=en_US)
