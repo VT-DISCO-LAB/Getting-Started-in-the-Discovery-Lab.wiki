@@ -6,7 +6,7 @@ The Printing Lab is outfitted with the equipment and materials you need for rapi
 ## Available Equipment
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
-* [FDM - Fused Deposition Modeling | Bambu Labs P1S] 
+* [FDM - Fused Deposition Modeling | Bambu Labs P1S](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
 
 
