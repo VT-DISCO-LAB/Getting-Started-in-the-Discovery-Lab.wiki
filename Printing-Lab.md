@@ -42,14 +42,14 @@ Before printing, you need a model to be printed. There are a wide variety of res
 **File Format** | In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with preparing your print.
 
 
-**Printing Material** | Currently, we stock the following resins that are available to Discovery Lab users. For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). For our SLA printer, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project.
+**Printing Material** | Currently, we stock the following resins and fillaments that are available to Discovery Lab users. For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). For our SLA printers, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project.
 
 | SLA Printer Resins  | DLP Printer Resins | Thermoplastic - FDM |
 | --------------------| ------------------ | ------------------- |
-| [White Resin V5](https://formlabs.com/store/materials/white-resin/)     | [Clear Photopolymer Resin](https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| [PETG-HF] (https://us.store.bambulab.com/products/petg-hf?srsltid=AfmBOopSaVVoUOF9kqoZejSQbyqDNLuAVgVap4iCERRq_C_d3ERBD7F6)
-| [Black Resin V5](https://formlabs.com/store/materials/black-resin/)    | [Master Mold for PDMS](https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/) |  
-| [Clear Resin V5](https://formlabs.com/store/materials/clear-resin/)     |  
-| [Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)   |
+|[White Resin V5](https://formlabs.com/store/materials/white-resin/)| [Clear Photopolymer Resin](https://cadworks3d.com/3d-materials/clear-encapsulated-device/)| [PETG-HF](https://us.store.bambulab.com/products/petg-hf?srsltid=AfmBOopSaVVoUOF9kqoZejSQbyqDNLuAVgVap4iCERRq_C_d3ERBD7F6)
+|[Black Resin V5](https://formlabs.com/store/materials/black-resin/)| [Master Mold for PDMS](https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/)|[ABS-GF](https://us.store.bambulab.com/products/abs-gf?srsltid=AfmBOopJ6QNGeeWDX_OiS6r-reRWvIfVzKpnfYjH0yoOwBgKJDsK4CqZ)|  
+|[Clear Resin V5](https://formlabs.com/store/materials/clear-resin/)|---|[PETG](https://us.store.bambulab.com/collections/petg?srsltid=AfmBOoryUduQpfTFrRKAQly8dtKt2vZo_Q01SWUk6wPka0g0-S8HMu-y)
+|[Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)|---|[PLA Basic](https://us.store.bambulab.com/products/pla-basic-filament?srsltid=AfmBOoojv8R9jMyQ4QaFn7nmgOnefux_ToRmo4X_QlUr1uCo5E9T_faP)|
 | [Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/) |
 
 
