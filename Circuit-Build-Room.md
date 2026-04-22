@@ -10,8 +10,17 @@ Oscilloscopes, Function Generators, Multimeters, and Power Supplies are also ava
 The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One Conductive Ink Printer](https://www.voltera.io/products/v-one) designed for prototyping and assembling Printable Circuit Boards (PCBs).
 
 # Beginner Guides for Using Equipment
+* Oscilloscope Guide
+* Function Generator guide
+* Multimeter Guide
+* Power Supply Guide
+* Soldering guide
 
 # Equipment Demo Videos
+* Introduction to Electronics Prototyping
+* Introduction to Soldering
+* Introduction to PCB Prototyping with the Voltera
+* Oscilloscope How-To
 
 #Full List of Electronics Prototyping / Testing Equipment
 We do not sell electronics parts. If there is a specific part you need for your project, you will need to purchase that part directly from an online vendor.
