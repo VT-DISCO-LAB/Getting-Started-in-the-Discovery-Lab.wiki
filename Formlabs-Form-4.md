@@ -42,4 +42,4 @@ We have two Formlabs Form 4 Resin printers and offer most of [Formlabs Standard 
 
 # Additional Resources
 * [Quick Start Guide](https://support.formlabs.com/s/article/Quick-Start-Guide-Form-4?language=en_US)
-* [Formlabs Form4 Printer Manua](https://media.formlabs.com/m/3e4df0e3abd6c913/original/-ENUS-Form-4-Manual.pdf)
+* [Formlabs Form4 Printer Manual](https://media.formlabs.com/m/3e4df0e3abd6c913/original/-ENUS-Form-4-Manual.pdf)
