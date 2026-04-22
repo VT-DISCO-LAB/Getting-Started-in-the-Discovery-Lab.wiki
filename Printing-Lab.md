@@ -53,7 +53,7 @@ Before printing, you need a model to be printed. There are a wide variety of res
 |[Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/)|---|---|
 
 
-### SLA Printing
+### FDM / SLA Printing
 * We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
 * After slicing is completed, you will have an opportunity to preview your print - estimated printing time, estimated material usage, notification of any supports that might be needed. Before starting a print, we will make sure it falls with our limits!
 
@@ -65,8 +65,8 @@ Before printing, you need a model to be printed. There are a wide variety of res
 ## Printing
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
-NOTE: For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer, you are able to process and initiate your print without a Discovery Lab Peer Leader
+NOTE: For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader
 
 
 ## Post-Processing
-Post processing is required for prints using the Discovery Lab's SLA and microfluidics printer. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with curing prints.
+Post processing is required for prints using the Discovery Lab's Printers. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with post-processing (if requested).
