@@ -22,7 +22,9 @@ The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One
 * Introduction to PCB Prototyping with the Voltera
 * Oscilloscope How-To
 
-#Full List of Electronics Prototyping / Testing Equipment
+# PCB Prototyping and Manufacturing
+
+# Full List of Electronics Prototyping / Testing Equipment
 We do not sell electronics parts. If there is a specific part you need for your project, you will need to purchase that part directly from an online vendor.
 | Name     | Description |   Qty | Image |
 | :---:    |  :---       | :---: | :---: |
