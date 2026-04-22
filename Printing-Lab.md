@@ -50,7 +50,7 @@ Before printing, you need a model to be printed. There are a wide variety of res
 |[Black Resin V5](https://formlabs.com/store/materials/black-resin/)| [Master Mold for PDMS](https://cadworks3d.com/3d-materials/pdms-master-mold-3d-printing-microfluidics-devices/)|[ABS-GF](https://us.store.bambulab.com/products/abs-gf?srsltid=AfmBOopJ6QNGeeWDX_OiS6r-reRWvIfVzKpnfYjH0yoOwBgKJDsK4CqZ)|  
 |[Clear Resin V5](https://formlabs.com/store/materials/clear-resin/)|---|[PETG](https://us.store.bambulab.com/collections/petg?srsltid=AfmBOoryUduQpfTFrRKAQly8dtKt2vZo_Q01SWUk6wPka0g0-S8HMu-y)
 |[Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)|---|[PLA Basic](https://us.store.bambulab.com/products/pla-basic-filament?srsltid=AfmBOoojv8R9jMyQ4QaFn7nmgOnefux_ToRmo4X_QlUr1uCo5E9T_faP)|
-| [Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/) |
+|[Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/)|---|---|
 
 
 ### SLA Printing
