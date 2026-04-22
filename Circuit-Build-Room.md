@@ -24,5 +24,4 @@ We do not sell electronics parts. If there is a specific part you need for your 
 | RIGOL DG2102 Waveform Generator | Produce precise and repeatable waveforms essential for testing and designing circuits or analyzing signals | 1 | ![Waveform Generator](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Waveform%20Generator%20Small.jpeg) |
 | RIGOL DP832 Power Supply | Poweryour prototype electronic systems | 2 | ![Power Supply](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabriction%20Lab_Power%20Supply%20Small.jpeg)
 | Microcontrollers | Digital computer systems that help operate larger devices | 1 | ![alt](url) |
-| PalmSens Electrochemical Detector | Perform various electrochemical techniques | 1 | ![Electrochemical Detector](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabrication%20Lab_Electrochemical%20Detector%20Small.jpeg)
 | DIGILENT Analog Discovery 3 Test and Measurement Device | Portable USB-powered test and measurement device (a digital oscilloscope, logic analyzer, waveform generator, pattern generator, and much more.) | 1 | ![alt](url) |
