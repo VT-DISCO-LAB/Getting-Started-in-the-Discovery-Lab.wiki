@@ -23,6 +23,13 @@ The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One
 * Oscilloscope How-To
 
 # PCB Prototyping and Manufacturing
+With the Voltera V-One PCB Printer](https://www.voltera.io/products/v-one) users are able to print circuits, drill holes for through-hole components, dispense solder paster directly on to your PCB, and reflow your PCB components using the printer's built in 550W heater.
+
+## PCB Design Resources
+Below is some recommended guidance for designing your PCB and links to reviewed/recommended resources.
+
+### Design Software
+There are three “main” PCB CAD programs: [KiCAD](https://www.kicad.org/) (free and open-source), [Eagle](https://www.autodesk.com/products/eagle/overview) (now owned by AutoDesk), and [Altium](https://www.altium.com/develop?trackingId=pm21&utm_medium=cross-network&utm_source=google&utm_campaign=ADV%7CGOOGLE%7CLEADS%7CPMAX%7CAltium%20Develop%7CCORE%7CUSA%7Cv1.0%7C03-10-2026&utm_content=&utm_term=&utm_id=23646025666&_bk=&_bt=&_bm=&_bn=x&_bg=&gad_source=1&gad_campaignid=23641407098&gbraid=0AAAAADhbwU_uAMMK_0oDqqo1cW7_SbKLu&gclid=CjwKCAjwtcHPBhADEiwAWo3sJnWYOmKSmqukjzv9TBdQ0awIqBuU1uFfUaQu1uISx04ywA4uMxIHLRoCMgUQAvD_BwE) (the industry standard), though there are literally dozens more. These each offer their own advantages and have their own disadvantages that won’t be covered here. But once you learn one, learning the others is often mostly just figuring our the new layout and where all the icons and settings are.
 
 # Full List of Electronics Prototyping / Testing Equipment
 We do not sell electronics parts. If there is a specific part you need for your project, you will need to purchase that part directly from an online vendor.
