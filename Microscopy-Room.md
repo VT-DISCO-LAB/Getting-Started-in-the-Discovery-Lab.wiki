@@ -7,6 +7,19 @@ Equipped with instruments for comprehensive molecular analysis of samples at a m
 | :---:    |  :---       | :---: | :---: |
 |Inverted Microscope with Fluorescence| A benchtop fluorescence microscope that is capable of simply and quickly capturing high resolution images | 1 | ![photo of the Discovery Lab's inverted microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room_Fluorescence%20Microscope.jpeg)|
 |AIRsight Infared Raman Microscope | Scientific instrument that allows you to obtain qualitative infared and Raman spectra from a sample | 1 | ![photo of the Discovery Lab's Infared Raman Microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/DSC_0607.jpeg)|
-|SALD-2300 Particle Size Analyzer| A analytical instrument that you can use to determine the size, distribution, and shape of particles in powder, liquid, or gas samples | 1 | ![photo of the Discovery Lab's particle size analyzer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/7AECDFBE-76BB-4F12-8A01-465EB6845581_1_105_c.jpeg)
+|SALD-2300 Particle Size Analyzer| A analytical instrument that you can use to determine the size, distribution, and shape of particles in powder, liquid, or gas samples | 1 | ![photo of the Discovery Lab's particle size analyzer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/7AECDFBE-76BB-4F12-8A01-465EB6845581_1_105_c.jpeg)|
+|Amscope Stereo Microscopes| ??? | 2| ??? |
+|Olympus Stereo Microscopes | ??? | 2 | ??? |
 
 ## Beginner Guides for Using Instruments
+
+## Instrument Specifications / Operation Information
+
+### Inverted Microscope with Fluorescence
+* **Training Required:** Microscopy Room Training and Inverted Microscope with Fluorescence Training & Peer Leader Check-off
+
+### AIRsight Infared Raman Microscope
+* **Training Required:** Microscopy Room Training and AIRsight Infared Raman Microscope Training & Peer Leader Check-off
+
+### SALD-2300 Particle Size Analyzer
+* **Training Required:** Microscopy Room Training and SALD-2300 Particle Size Analyzer Training & Peer Leader Check-off
