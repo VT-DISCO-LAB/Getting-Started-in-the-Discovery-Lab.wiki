@@ -25,6 +25,16 @@ The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One
 # PCB Prototyping and Manufacturing
 With the Voltera V-One users are able to print circuits, drill holes for through-hole components, dispense solder paster directly on to your PCB, and reflow your PCB components using the printer's built in 550W heater.
 
+## Voltera V-One Specifications
+* **Training Required:** Circuit Build Room Training and Voltera Training & Peer Leader Check-off
+* **Build Area Size:** 135 x 113.5mm (5.3x4.4in)
+* **Available Materials:** [Voltera Consumables](https://store.voltera.io/collections/consumables?page=2)
+* **Stocked Materials:**
+* **Supported File Types:** Gerber
+
+## Voltera Desktop Software
+* [Download the V-One Software](https://docs.voltera.io/docs/v-one/downloads/download-the-v-one-software)
+
 ## PCB Design Resources
 Below is some recommended guidance for designing your PCB and links to reviewed/recommended resources.
 
