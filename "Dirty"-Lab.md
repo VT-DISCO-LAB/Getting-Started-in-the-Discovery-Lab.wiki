@@ -7,7 +7,7 @@ Samples that are permitted in the Discovery Lab include materials / organisms th
 
 Samples that are **not** permitted include: Diagnostic specimens from humans or animals and acute biological toxins. 
 
-**If there are any questions about what samples are or are not permitted in the Discovery Lab, please contact the Discovery Lab’s Instrument and Facility Manager.**
+**If there are any questions about what samples are or are not permitted in the Discovery Lab, please contact the Discovery Lab’s Instrument and Facility Manager - [Ryan McGinty](ryan131@vt.edu).**
 
 ## **Dirty Lab Equipment**
 | Name   | Description |  QTY   | Image |
