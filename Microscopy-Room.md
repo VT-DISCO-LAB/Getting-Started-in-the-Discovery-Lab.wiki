@@ -5,7 +5,8 @@ Equipped with instruments for comprehensive molecular analysis of samples at a m
 ## Microscopy Room Instruments
 | Name     | Description |   Qty | Image |
 | :---:    |  :---       | :---: | :---: |
-|Evident Inverted Microscope with Fluorescence| A benchtop fluorescence microscope that is capable of simply and quickly capturing high resolution images | 1 | ![photo of the Discovery Lab's inverted microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room_Fluorescence%20Microscope.jpeg)|
+|Inverted Microscope with Fluorescence| A benchtop fluorescence microscope that is capable of simply and quickly capturing high resolution images | 1 | ![photo of the Discovery Lab's inverted microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room_Fluorescence%20Microscope.jpeg)|
 |AIRsight Infared Raman Microscope | Scientific instrument that allows you to obtain qualitative infared and Raman spectra from a sample | 1 | ![photo of the Discovery Lab's Infared Raman Microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/DSC_0607.jpeg)|
+|SALD-2300 Particle Size Analyzer| A analytical instrument that you can use to determine the size, distribution, and shape of particles in powder, liquid, or gas samples | 1 | ![photo of the Discovery Lab's particle size analyzer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/7AECDFBE-76BB-4F12-8A01-465EB6845581_1_105_c.jpeg)
 
 ## Beginner Guides for Using Instruments
