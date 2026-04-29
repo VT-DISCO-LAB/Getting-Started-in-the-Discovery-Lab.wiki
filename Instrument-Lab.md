@@ -3,7 +3,7 @@
 Outfitted with state-of-the-art instruments for Gas Chromatography - Mass Spectrometry, Liquid Chromatography - Mass Spectrometry, microbial identification, polymer analysis, and protein analysis.
 
 ## Instruments
-The following instruments are available in the Instrument Lab for user to work with. Additional information is accessible on each instrument's page.
+The following instruments are available in the Instrument Lab for user to work with. Additional information is accessible on each instrument's page. All users wishing to use instruments must complete the required training and be checked off by a Peer Leader before using any instruments/equipment.
 
 | Name   | Description | Image |
 | :---:  |    :---:    | :---: |
