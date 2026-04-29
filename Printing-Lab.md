@@ -11,11 +11,11 @@ The Printing Lab is outfitted with the equipment and materials you need for rapi
 
 
 ### Comparison of Available Printing Equipment
-| Printing Technology  | Material Strength | Accuracy | Geometric Freedom | Relative Cost |
-| ---------------------| ------------------| -------- | ----------------- | ------------- | 
-| FDM Printer | Very Good | Fair to Good | Fair | $ |
-| SLA Printer | Excellent | Very Good | Good | $$ - $$$$$* |
-| DLP Printer | Good | Excellent | Good | $$$$ |
+| Printing Technology    | Material Strength   | Accuracy   | Geometric Freedom   | Relative Cost   | Photo |
+| :---------------------:| :------------------:| :--------: | :-----------------: | :-------------: | :----:|
+| FDM Printer | Very Good | Fair to Good | Fair | $ |![photo of the Discovery Lab's FDM printer](???)|
+| SLA Printer | Excellent | Very Good | Good | $$ - $$$$$* |![Photo of the Discovery Lab's SLA printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_SLA%20Printer%20Medium.jpeg)|
+| DLP Printer | Good | Excellent | Good | $$$$ |![photo of the Discovery Lab's DLP Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Microfluidics%20Printer%20Medium.jpeg)|
 
 *Cost depends on material (resin) selection
 
