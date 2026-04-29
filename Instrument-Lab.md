@@ -3,6 +3,8 @@
 Outfitted with state-of-the-art instruments for Gas Chromatography - Mass Spectrometry, Liquid Chromatography - Mass Spectrometry, microbial identification, polymer analysis, and protein analysis.
 
 ## Instruments
+The following instruments are available in the Instrument Lab for user to work with. Additional information is accessible on each instrument's page.
+
 | Name   | Description | Image |
 | :---:  |    :---:    | :---: |
 | MALDI ToF Mass Spectrometer | Content Cell | ![MALDI ToF Mass Spectrometer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Instrument%20Lab_MALDI%20ToF%20Small.jpeg) |
