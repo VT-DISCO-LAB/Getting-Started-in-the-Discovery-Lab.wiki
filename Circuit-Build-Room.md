@@ -24,10 +24,20 @@ The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One
 
 # PCB Prototyping and Manufacturing
 With the Voltera V-One users are able to print circuits, drill holes for through-hole components, dispense solder paster directly on to your PCB, and reflow your PCB components using the printer's built in 550W heater.
+* Additive manufacturing technology. Process starts with a sheet of FR4 and adds conductive ink where there should be traces.
+* Traces are made of conductive ink. Conductive ink has a higher resistance than copper.
+* Requires specialized / propriety solder. We keep in stock, but can be harder to use vs. normal solder.
 
 ## Voltera V-One Specifications
 * **Training Required:** Circuit Build Room Training and Voltera Training & Peer Leader Check-off
 * **Build Area Size:** 135 x 113.5mm (5.3x4.4in)
+* **Minimum Clearance and Trace Width:** 0.4 mm
+* **Recommended Clearance and Trace Width:** 0.5 mm (or greater)
+* **Minimum Hole Size:** 0.2 mm
+* **Recommended Minimum Hole Size:** 0.7 mm
+* **Maximum Hole Size:** 1.6 mm
+* **Via Hole Size:** 0.7 mm
+* **Via Pad Size:** 0.9 mm
 * **Available Materials:** [Voltera Consumables](https://store.voltera.io/collections/consumables?page=2)
 * **Stocked Materials:**
 * **Supported File Types:** Gerber
@@ -45,6 +55,7 @@ There are two “main” PCB CAD programs: [KiCAD](https://www.kicad.org/) (free
 * [Voltera V-One Circuit Design](https://docs.voltera.io/docs/v-one/learn-v-one/circuit-design-for-v-one) Voltera guidance materials specific to using the V-One for design and fabrication.
 * [Georgia Tech KiCAD Tutorial](https://www.youtube.com/playlist?list=PLaHV-4SxpcHyxIewNGTkg91Whu2T2Rbzt) Video series that highlights key principles for using KiCAD for PCB design.
 * [PCB Design Tutorial](https://www.scs.stanford.edu/~zyedidia/docs/pcb/pcb_tutorial.pdf)An old but excellent tutorial on board design. Covers a wide variety of topics from the basic (e.g. what are “thou”s) to more advanced (e.g. design for manufacturing). Highly recommended, even if some of the details are a bit out of date.
+* Vias: Vias connect the top and bottom layers of a board and are an essential component for designing a two-sided circuit. However, Vias are difficulty to install and required using a rivet to connect the top and bottom layers of a board. Smaller via sizes can be achieved by soldering a fine wire through the hole, but this is extremely time consuming. Via rivets are available in (drill size) 0.7 mm, 0.9 mm, 1.3 mm, 1.5 mm, & 1.7 mm. Larger sizes tend to be easier to install at the cost of more board space. For all sizes, add 50% to the drill size to get the pad size.
 
 # Full List of Electronics Prototyping / Testing Equipment
 We do not sell electronics parts. If there is a specific part you need for your project, you will need to purchase that part directly from an online vendor.
