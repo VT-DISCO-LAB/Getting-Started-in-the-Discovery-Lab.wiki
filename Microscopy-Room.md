@@ -5,7 +5,7 @@ Equipped with industry-relevant light, infrared, and raman microscopy instrument
 ## Microscopy Room Instruments
 | Name     | Description |   Qty | Image |
 | :---:    |  :---       | :---: | :---: |
-|Evident APX100 Inverted Microscope with Fluorescence| Capable of easilty and quickly capturing high resolution images | 1 | ![photo of the Discovery Lab's inverted microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room_Fluorescence%20Microscope.jpeg)|
+|Evident APX100 Inverted Microscope with Fluorescence| Capable of easily and quickly capturing high resolution images | 1 | ![photo of the Discovery Lab's inverted microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room_Fluorescence%20Microscope.jpeg)|
 |AIRsight Infared Raman Microscope | Preforms non-destructive molecular analysis of samples; identifying the chemical comparison of samples. Used for polymer identification, material defect analysis, phase identification, & more. | 1 | ![photo of the Discovery Lab's Infared Raman Microscope](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/DSC_0607.jpeg)|
 |SALD-2300 Particle Size Analyzer| A analytical instrument that you can use to determine the size, distribution, and shape of particles in powder, liquid, or gas samples | 1 | ![photo of the Discovery Lab's particle size analyzer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/7AECDFBE-76BB-4F12-8A01-465EB6845581_1_105_c.jpeg)|
 |Amscope Stereo Microscopes| ??? | 2| ??? |
