@@ -1,5 +1,9 @@
 ![Photo of Discovery Lab Circuit Build Room](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Circuit%20Build%20Room%20Website%20Section%20Banner.jpeg)
 
+**SAFETY IS THE NUMBER ONE PRIORITY WHEN WORKING WITH ELECTRONIC COMPONENTS, FABRICATING ELECTRONIC DEVICES, AND/OR TESTING ELECTRONIC EQUIPMENT**
+
+In addition to the normal risks associated with sharp and/or moving objects, the electronics workbench, also carries a slight risk of fire, burns, electrical shock, and hazardous fumes. **You must remain alert and attentive and ALWAYS use the proper personal protective equipment (PPE) such as safety glasses, fume extractors, etc. when working with these tools.** No food or drink is allowed at the electronics workbench.
+
 The Circuit Build Room is equipped with all the required materials/equipment for electrical/electronic design, prototyping, and testing
 
 # Circuit Build Room Equipment
