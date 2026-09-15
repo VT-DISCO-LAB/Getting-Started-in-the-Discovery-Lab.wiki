@@ -22,6 +22,16 @@ The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One
 * Introduction to PCB Prototyping with the Voltera
 * Oscilloscope How-To
 
+# Electronics Components Inventory
+Electronic components are stored at the workbenches in the Circuit Build Room or in the cabinets located in the Fabrication Lab and Circuit Build Room. See our Equipment and Material Inventory for a Detailed breakdown of where all components are located. We keep the following components stocked in the Lab.
+* Microcontrollers
+* Breadboards and Wire
+* Various Connectors and Cabling
+* Resistors, Capacitors, Diodes (range of values)
+* Buttons, Switches, Potentiometers
+* Various Sensors
+* LEDs
+
 # PCB Prototyping and Manufacturing
 With the Voltera V-One users are able to print circuits, drill holes for through-hole components, dispense solder paster directly on to your PCB, and reflow your PCB components using the printer's built in 550W heater.
 * Additive manufacturing technology. Process starts with a sheet of FR4 and adds conductive ink where there should be traces.
