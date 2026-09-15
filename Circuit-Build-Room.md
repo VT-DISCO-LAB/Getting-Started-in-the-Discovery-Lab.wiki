@@ -36,6 +36,10 @@ Electronic components are stored at the workbenches in the Circuit Build Room or
 * Various Sensors
 * LEDs
 
+# Introductory Electronics Resources
+* [Introduction to Circuits] (https://www.allaboutcircuits.com/education/) Online textbook, video lectures and tutorials to help get you started with circuit design.
+* [Tinkercad Circuits] (https://www.tinkercad.com/circuits) Circuit simulator that can interface with your 3D projects
+
 # PCB Prototyping and Manufacturing
 With the Voltera V-One users are able to print circuits, drill holes for through-hole components, dispense solder paster directly on to your PCB, and reflow your PCB components using the printer's built in 550W heater.
 * Additive manufacturing technology. Process starts with a sheet of FR4 and adds conductive ink where there should be traces.
