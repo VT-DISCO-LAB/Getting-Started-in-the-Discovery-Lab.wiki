@@ -1,6 +1,8 @@
 # Overview
 Stereolithography (SLA) is a precise, resin-based 3D printing technology that uses a UV laser to cure liquid photopolymer resin into solid, high-resolution, and intricate parts. SLA printing is an ideal technology for producing detailed models with smooth surface finishes, high strength, and accuracy.
 
+We have two Formlabs Form 4 Resin printers and offer most of [Formlabs Standard Resins](https://formlabs.com/store/materials/)
+
 ## Strengths
 * High resolution and detail
 * Smooth surface finish
@@ -12,8 +14,6 @@ Stereolithography (SLA) is a precise, resin-based 3D printing technology that us
 * Higher material costs
 * Greater processing costs
 * Greater environmental impact
-
-We have two Formlabs Form 4 Resin printers and offer most of [Formlabs Standard Resins](https://formlabs.com/store/materials/)
 
 # Specifications
 * **Build Volume:** 200 × 125 × 210 mm
