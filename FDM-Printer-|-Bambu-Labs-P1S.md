@@ -26,15 +26,9 @@ We have one Bambu Labs P1s and offer most commercially available filaments
 **On-hand Materials:** 
 
 # Equipment
-## Formlabs Form 4 Printer
-## Formlabs Form Wash V2
-## Formlabs Form Cure V2 120V
+## Bambu Labs P1S Printer
 
 # Design Resources
-* [Formlabs Design Specifications for 3D Models](https://support.formlabs.com/s/article/Design-specifications-for-3D-models-Form-4-generation?language=en_US)
-* [Best Practices for Printing with the Form 4](https://support.formlabs.com/s/article/Best-practices-for-printing-with-Form-4-generation-printers?language=en_US)
-* [Formlabs Training Resources](https://support.formlabs.com/s/article/Form-4-and-Form-4L-generation-training?language=en_US)
+
 
 # Additional Resources
-* [Quick Start Guide](https://support.formlabs.com/s/article/Quick-Start-Guide-Form-4?language=en_US)
-* [Formlabs Form4 Printer Manual](https://media.formlabs.com/m/3e4df0e3abd6c913/original/-ENUS-Form-4-Manual.pdf)
