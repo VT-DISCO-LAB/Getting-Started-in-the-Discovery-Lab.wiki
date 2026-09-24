@@ -39,6 +39,9 @@ Before printing, you need a model to be printed. There are a wide variety of res
 
 
 ## Preparing your Print
+**Submitting a Request to Use the Discovery Lab's 3-D Printing Technologies** | In order to use the Discovery Lab's 3-D printers you first need to complete our required training and submit a [request to use one of our 3-D printers](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hGiVYK0Q-kCGPU8yweOjeuM5fq9CNiJFt12_6fej-pZUN1hQSUszMThVNlFTV1pWTlJISVU1V1NQTi4u) Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
+
+
 **File Format** | In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with preparing your print.
 
 
