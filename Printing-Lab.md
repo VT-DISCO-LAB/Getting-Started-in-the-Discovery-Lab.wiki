@@ -38,6 +38,10 @@ See below for a brief overview of the different 3D printing technologies availab
 
 </summary>
 
+
+<details>
+
+<summary> **Getting Started with 3D Printing**</summary>
 # **Getting Started with 3D Printing**
 
 ## **3D Printing Process**
@@ -113,3 +117,5 @@ Once your model is prepared, a Discovery Lab Peer Leader will help start your pr
 
 ### Post-Processing
 Post processing is required for prints using the Discovery Lab's Printers. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with post-processing (if requested).
+
+</summary>
