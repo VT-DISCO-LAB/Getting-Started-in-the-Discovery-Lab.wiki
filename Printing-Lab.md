@@ -2,15 +2,11 @@
 
 The Printing Lab is outfitted with all the equipment and materials you need for rapid prototyping, manufacturing parts with complex geometries, or fabricating Microfluidic devices. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
 
-
-
-
 ## Available Equipment
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * [FDM - Fused Deposition Modeling | Bambu Labs P1S](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
-
 
 ### Comparison of Available Printing Equipment
 | Printing Technology    | Material Strength   | Accuracy   | Geometric Freedom   | Relative Cost   | Photo |
@@ -47,7 +43,8 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
 
-##### Things to Keep In Mind When Designing or Download Models
+> [!NOTE] 
+> Things to Keep In Mind When Designing or Download Models
 * **Format:** You will need your model saved as an .stl or .obj file 
 * **Size*:** Make sure your model fits within your selected printer's build volume 
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
