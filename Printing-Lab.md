@@ -12,13 +12,15 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 The Discovery Lab provides a variety of 3D printing technologies, each of which presents its own set of advantages and disadvantages.
 
 See below for a brief overview of the different 3D printing technologies available for users.
-| Type of Technology   | Available Printer  | Photo   | Description of Technology| 
-| :--------------------| :------------------| :------ | :------------------------|
-| **Fused Deposition Printing (FDM)**|![Bambu Lab P1sf](https://us.store.bambulab.com/products/p1s?id=583855874739507208&skr=yes&gad_source=1&gad_campaignid=20322394304&gbraid=0AAAAAo9so7PLXwwTrysAueqk3LOHT6o9c&gclid=CjwKCAjwrbfWBhAeEiwAc2e6PqcTFlomw2MXGENRSCZksE7MJ-kZULCQNuUUtX0JiVocSjc0pe49iRoCC-kQAvD_BwE)|!FDM Printer(https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)|<ul><li>The most common 3D printing technology and the technology you are probably most familiar with<ul><li>With FDM printing, a project is fabricated through material extrusion - layers of thermoplastic filament are dispensed from a hot-nozzle<ul><li>FDM printing is able to produce durable and economical parts|
+|.                     | Type of Technology   | Available Printer  | Photo   | Description of Technology| 
+| :--------------------| :--------------------| :----------------- | :-------|:-------------------------|
+|![FDM Model Graphic](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/FDM%20Graphic.png)| **Fused Deposition Printing (FDM)**|![Bambu Lab P1sf](https://us.store.bambulab.com/products/p1s?id=583855874739507208&skr=yes&gad_source=1&gad_campaignid=20322394304&gbraid=0AAAAAo9so7PLXwwTrysAueqk3LOHT6o9c&gclid=CjwKCAjwrbfWBhAeEiwAc2e6PqcTFlomw2MXGENRSCZksE7MJ-kZULCQNuUUtX0JiVocSjc0pe49iRoCC-kQAvD_BwE)|!FDM Printer(https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)|<ul><li>The most common 3D printing technology and the technology you are probably most familiar with<ul><li>With FDM printing, a project is fabricated through material extrusion - layers of thermoplastic filament are dispensed from a hot-nozzle<ul><li>FDM printing is able to produce durable and economical parts|
 
+|![SLA Printing Graphic](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/SLA%20Graphic.png)|**Stereolithography (SLA)**|![formlabs Form4 Printer](https://formlabs.com/3d-printers/form-4/)| ![Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)|<ul><li>Is a 3D printing technology where an object is produced by using light-activated polymerization to selectively cure liquid photopolymer resin.<ul><li>SLA is an ideal technique when you need strength and accuracy and/or when geometry may be to complex to achieve with FDM printing. Most SLA resins afford high-temperature resistance, sterilizability, and biocompatibility. 
 
+|
 
-* [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
+ 
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
 
