@@ -116,5 +116,4 @@ Once your model is prepared, a Discovery Lab Peer Leader will help start your pr
 >  For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader.
 
 ### **Post-Processing**
-<summary>Post-Processing</summary>
 Post processing is required for prints using the Discovery Lab's Printers. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with post-processing (if requested).
