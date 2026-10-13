@@ -72,7 +72,6 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 
 > [!NOTE] 
 > Things to Keep In Mind When Designing or Download Models
-
 * **Format:** You will need your model saved as an .stl or .obj file 
 * **Size*:** Make sure your model fits within your selected printer's build volume 
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
@@ -90,7 +89,7 @@ Once you have prepared your model and selected your printer. You will need to us
 <summary>Printing Material</summary> 
 
 Currently, we stock the following resins and fillaments. These are available to Discovery Lab users. Printing in the lab is completely free for all student users.<br>
-For the SLA printer we can work with users to order specific [!Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist).<br> 
+For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist).<br> 
 For our SLA printers, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project. 
 
 | SLA Printer Resins  | DLP Printer Resins | Thermoplastic - FDM |
@@ -104,7 +103,8 @@ For our SLA printers, we are able to print with any 405 nm photopolymer resin. R
 
 <details>
 <summary>Slicing Process</summary> 
-After you slice your model, you will get a preview of your print. This will include the estimated print time, material usage, and any supports that will be needed. 
+
+After you slice your model, you will get a preview of your print. This will include the estimated print time, material usage, and any supports that will be needed.<br> 
 Use this information to **Submit a Request to Use the Discovery Lab's 3-D Printing Technologies** - In order to use the Discovery Lab's 3-D printers you first need to complete our required training and submit a [request to use one of our 3-D printers](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hGiVYK0Q-kCGPU8yweOjeuM5fq9CNiJFt12_6fej-pZUN1hQSUszMThVNlFTV1pWTlJISVU1V1NQTi4u) 
 
 Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
