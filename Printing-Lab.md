@@ -1,6 +1,6 @@
 ![Photo of the Discovery Lab's Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)
 
-The Printing Lab is outfitted with the equipment and materials you need for rapid prototyping and/or manufacturing parts with complex geometries for precise manipulation of fluids. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
+The Printing Lab is outfitted with all the equipment and materials you need for rapid prototyping, manufacturing parts with complex geometries, or fabricating Microfluidic devices. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
 
 
 ## Available Equipment
