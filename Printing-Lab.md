@@ -74,7 +74,7 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 > [!NOTE]
 > Things to Keep In Mind When Designing or Download Models <br>
 * **Format:** You will need your model saved as an .stl or .obj file 
-* **Size*:** Make sure your model fits within your selected printer's build volume 
+* **Size:** Make sure your model fits within your selected printer's build volume 
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
