@@ -61,12 +61,14 @@ It all starts with CAD - any program you can use to create 3D models.<br>
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
 </details>
+
 <details>
 <summary>Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online.<br> 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
+
 > [!NOTE] 
 > Things to Keep In Mind When Designing or Download Models
 * **Format:** You will need your model saved as an .stl or .obj file 
