@@ -24,13 +24,14 @@ See below for a brief overview of the different 3D printing technologies availab
 | FDM Printer | Very Good | Fair to Good | Fair | $ |![photo of the Discovery Lab's FDM printer](???)|
 | SLA Printer | Excellent | Very Good | Good | $$ - $$$$$* |![Photo of the Discovery Lab's SLA printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_SLA%20Printer%20Medium.jpeg)|
 | DLP Printer | Good | Excellent | Good | $$$$ |![photo of the Discovery Lab's DLP Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Microfluidics%20Printer%20Medium.jpeg)|
+
 *Cost depends on material (resin) selection
 
 ### Available Subtractive Manufacturing Equipment
 |        | Type of Technology       | Available Equipment | Description of Technology                                               | 
 | :------| :------------------------| :----------------- | :---------------------------------------------------------------------- |
 | ![Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/CNC%20Mill%20Canvas%20Graphic.png)|Benchtop CNC Mill| [Nomad 3 Benchtop CNC](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)|•The Discovery Lab's Carbide 3D Nomad 3 is a fully enclosed bench top milling machine. Capable of carving, cutting, and engraving a range of materials, including soft metals (e.g. aluminum & brass) plastics, woods, and machining wax. <br>•You can use the Nomad 3 for printable circuit board (PCB) manufacturing, prototyping mechanical parts, small woodworking projects, or lost-wax casting.|
-|![Automatic Cutting Machine](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Automatic%20Cutter%20Graphic.png)|**Automatic Cutting Machine**| Cricut Maker 4|•The Discovery Lab's Cricut Maker 4 is available for users to cut, deboss, and/or engrave a range of flat materials, including paper, cardstock, fabric, vinyl, and leather.<br>•The Cricut Maker 4 is also able to: help you manufacture paper-based microfluidic devices, rapidly prototype custom gaskets and seals for other lab equipment, produce custom filter papers, or producing wearable sensors.|
+|![Automatic Cutting Machine](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Automatic%20Cutter%20Graphic.png)|**Automatic Cutting Machine**| [Cricut Maker 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cricut-Maker-4)|•The Discovery Lab's Cricut Maker 4 is available for users to cut, deboss, and/or engrave a range of flat materials, including paper, cardstock, fabric, vinyl, and leather.<br>•The Cricut Maker 4 is also able to: help you manufacture paper-based microfluidic devices, rapidly prototype custom gaskets and seals for other lab equipment, produce custom filter papers, or producing wearable sensors.|
 
 # **Getting Started with 3D Printing**
 
