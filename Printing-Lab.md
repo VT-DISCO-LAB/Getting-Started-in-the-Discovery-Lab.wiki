@@ -6,13 +6,23 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 |     |    | 
 |:----|:---| 
 | **Additive Manufacturing Equipment** Additive manufacturing, or 3D printing, involves creating an object by adding material layer by layer, following a digital blueprint. This method minimizes waste and allows for complex designs, though material choices can be limited, and print times can be lengthy for certain objects. | ![Photo of Additive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Additive%20Manufacturing.png)
-| ** Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.| ![Photo of Subtractive Manufacturing Process] (https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
+| **Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.| ![Photo of Subtractive Manufacturing Process] (https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
+
+### Available 3D Printing Technologies
+The Discovery Lab provides a variety of 3D printing technologies, each of which presents its own set of advantages and disadvantages.
+
+See below for a brief overview of the different 3D printing technologies available for users.
+| Type of Technology   | Available Printer  | Photo   | Description of Technology| 
+| :--------------------| :------------------| :------ | :------------------------|
+| **Fused Deposition Printing (FDM)**| ![Bambu Lab P1sf](https://us.store.bambulab.com/products/p1s?id=583855874739507208&skr=yes&gad_source=1&gad_campaignid=20322394304&gbraid=0AAAAAo9so7PLXwwTrysAueqk3LOHT6o9c&gclid=CjwKCAjwrbfWBhAeEiwAc2e6PqcTFlomw2MXGENRSCZksE7MJ-kZULCQNuUUtX0JiVocSjc0pe49iRoCC-kQAvD_BwE)|!FDM Printer(https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)| *The most common 3D printing technology and the technology you are probably most familiar with *With FDM printing, a project is fabricated through material extrusion - layers of thermoplastic filament are dispensed from a hot-nozzle *FDM printing is able to produce durable and economical parts|
 
 
 
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
-* [FDM - Fused Deposition Modeling | Bambu Labs P1S](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)
+
+
+* [FDM - Fused Deposition Modeling | Bambu Labs P1S](
 * [CNC Mill | Nomad 3 Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)
 
 ### Comparison of Available Printing Equipment
