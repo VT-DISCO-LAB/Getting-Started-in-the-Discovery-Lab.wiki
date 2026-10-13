@@ -54,7 +54,7 @@ Comparison of Available Printing Equipment
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 <details>
 <summary>Resources for Designing Models</summary>
-It all starts with CAD - any program you can use to create 3D models. 
+It all starts with CAD - any program you can use to create 3D models.<br> 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
 * [Blender](https://www.blender.org/): A free and open-source 3D modeling software. Best suited for creating complex models
@@ -63,7 +63,7 @@ It all starts with CAD - any program you can use to create 3D models.
 </details>
 <details>
 <summary>Resources for Finding Models</summary>
-Don't want to learn CAD? No worries, there are tons of files online. 
+Don't want to learn CAD? No worries, there are tons of files online.<br> 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
