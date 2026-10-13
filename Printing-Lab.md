@@ -1,16 +1,14 @@
 ![Photo of the Discovery Lab's Printing Lab](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Webstie%20Section%20Banner%20Medium.jpeg)
 
 The Printing Lab is outfitted with all the equipment and materials you need for rapid prototyping, manufacturing parts with complex geometries, or fabricating Microfluidic devices. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
-<details>
-
-<summary> Available equipment in the Discovery Lab</summary>
 
 ## Available Equipment
 |     |    | 
 |:----|:---| 
 | **Additive Manufacturing Equipment** Additive manufacturing, or 3D printing, involves creating an object by adding material layer by layer, following a digital blueprint. This method minimizes waste and allows for complex designs, though material choices can be limited, and print times can be lengthy for certain objects. | ![Photo of Additive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Additive%20Manufacturing.png)| 
 |**Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.|![Photo of Subtractive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
-
+<details>
+<summary> Available 3D Printing Technologies</summary>
 ### Available 3D Printing Technologies
 The Discovery Lab provides a variety of 3D printing technologies, each of which presents its own set of advantages and disadvantages.
 
@@ -20,7 +18,8 @@ See below for a brief overview of the different 3D printing technologies availab
 |![FDM Model Graphic](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/FDM%20Graphic.png)| **Fused Deposition Printing (FDM)**|[Bambu Lab P1S](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)|•The most common 3D printing technology and the technology you are probably most familiar with<br>•FDM printing, a project is fabricated through material extrusion - layers of thermoplastic filament are dispensed from a hot-nozzle<br>•FDM printing is able to produce durable and economical parts|
 |![SLA Printing Graphic](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/SLA%20Graphic.png)|**Stereolithography (SLA)**|[Formlabs Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/SLA-Printing-%7C-Formlabs-Form-4)|•Is a 3D printing technology where an object is produced by using light-activated polymerization to selectively cure liquid photopolymer resin<br>•SLA is an ideal technique when you need strength and accuracy and/or when geometry may be to complex to achieve with FDM printing<br>• Most SLA resins afford high-temperature resistance, sterilizability, and biocompatibility.|
 |![Digital Light Processing (DLP)](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/DLP%20Printer%20Graphic.png)|**Digital Light Processing (DLP) Printing**|[CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)|•Similar to SLA printing, DLP printing forms an object by selectively curing layers of liquid resin.<br>•Unlike with SLA, DLP uses a digital light source to cure entire layers simultaneously, leading to faster print times.<br>•DLP prints have extremely high resolution.<br>•The Discovery Lab's DLP printer is purpose build for microfluidic applications (more on this later in the module).
-
+<details>
+<summary>Comparison of Available Printing Equipment</summary>
 #### Comparison of Available Printing Equipment
 | Printing Technology    | Material Strength   | Accuracy   | Geometric Freedom   | Relative Cost   | Photo |
 | :---------------------:| :------------------:| :--------: | :-----------------: | :-------------: | :----:|
@@ -29,6 +28,8 @@ See below for a brief overview of the different 3D printing technologies availab
 | DLP Printer | Good | Excellent | Good | $$$$ |![photo of the Discovery Lab's DLP Printer](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab_Microfluidics%20Printer%20Medium.jpeg)|
 
 *Cost depends on material (resin) selection
+</details>
+</details>
 
 ### Available Subtractive Manufacturing Equipment
 |        | Type of Technology       | Available Equipment | Description of Technology                                               | 
