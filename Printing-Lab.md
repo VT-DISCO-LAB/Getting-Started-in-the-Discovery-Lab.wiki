@@ -7,6 +7,7 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 |:----|:---| 
 | **Additive Manufacturing Equipment** Additive manufacturing, or 3D printing, involves creating an object by adding material layer by layer, following a digital blueprint. This method minimizes waste and allows for complex designs, though material choices can be limited, and print times can be lengthy for certain objects. | ![Photo of Additive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Additive%20Manufacturing.png)| 
 |**Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.|![Photo of Subtractive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
+
 ### Available 3D Printing Technologies
 <details>
 <summary> Available 3D Printing Technologies</summary>
@@ -35,7 +36,6 @@ Comparison of Available Printing Equipment
 ### Available Subtractive Manufacturing Equipment
 <details>
 <summary>Available Subtractive Manufacturing Equipment</summary>
-
 |        | Type of Technology       | Available Equipment | Description of Technology                                               | 
 | :------| :------------------------| :----------------- | :---------------------------------------------------------------------- |
 | ![Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/CNC%20Mill%20Canvas%20Graphic.png)|Benchtop CNC Mill| [Nomad 3 Benchtop CNC](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)|•The Discovery Lab's Carbide 3D Nomad 3 is a fully enclosed bench top milling machine. Capable of carving, cutting, and engraving a range of materials, including soft metals (e.g. aluminum & brass) plastics, woods, and machining wax. <br>•You can use the Nomad 3 for printable circuit board (PCB) manufacturing, prototyping mechanical parts, small woodworking projects, or lost-wax casting.|
