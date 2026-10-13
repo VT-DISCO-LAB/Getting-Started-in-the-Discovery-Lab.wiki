@@ -50,20 +50,18 @@ Comparison of Available Printing Equipment
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
 
-
-<details>
-<summary>### **Find a Model**</summary>
+### **Find a Model**
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 <details>
-<summary>#### Resources for Designing Models</summary>
+<summary>Resources for Designing Models</summary>
 It all starts with CAD - any program you can use to create 3D models. 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
 * [Blender](https://www.blender.org/): A free and open-source 3D modeling software. Best suited for creating complex models
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
-<details>
-<summary>#### Resources for Finding Models</summary>
+</details>
+<summary>Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online. 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
@@ -76,19 +74,15 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
 </details>
-</details>
-</details>
+
 
 ### **Selecting Your Printer**
-<details>
-<summary>Selecting Your Printer</summary>
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
-</details>
+
 ### **Preparing Your Print**
-<details>
-<summary>Preparing Your Print</summary>
 Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
-#### Printing Material 
+<details>
+<summary>Printing Material</summary> 
 Currently, we stock the following resins and fillaments. These are available to Discovery Lab users. Printing in the lab is completely free for all student users.
 For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). 
 For our SLA printers, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project. 
@@ -100,7 +94,9 @@ For our SLA printers, we are able to print with any 405 nm photopolymer resin. R
 |[Clear Resin V5](https://formlabs.com/store/materials/clear-resin/)|---|[PETG](https://us.store.bambulab.com/collections/petg?srsltid=AfmBOoryUduQpfTFrRKAQly8dtKt2vZo_Q01SWUk6wPka0g0-S8HMu-y)
 |[Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)|---|[PLA Basic](https://us.store.bambulab.com/products/pla-basic-filament?srsltid=AfmBOoojv8R9jMyQ4QaFn7nmgOnefux_ToRmo4X_QlUr1uCo5E9T_faP)|
 |[Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/)|---|---|
-#### Slicing Process
+</details>
+<details>
+<summary>Slicing Process</summary> 
 After you slice your model, you will get a preview of your print. This will include the estimated print time, material usage, and any supports that will be needed. Use this information to **Submit a Request to Use the Discovery Lab's 3-D Printing Technologies** - In order to use the Discovery Lab's 3-D printers you first need to complete our required training and submit a [request to use one of our 3-D printers](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hGiVYK0Q-kCGPU8yweOjeuM5fq9CNiJFt12_6fej-pZUN1hQSUszMThVNlFTV1pWTlJISVU1V1NQTi4u) 
 
 Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
@@ -111,20 +107,13 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 * **Volume (SLA Printing Only):** Your print must use less than 100ml of resin.
 * **Concurrent Prints:** You must not have any prints currently in the printing queu or actively printing.
 * **Print Management:** The Discovery Lab Leadership Team and Peer Leaders reserve the right to deny any model from being printed. Discovery Lab Leadership Team members and Peer Leaders reserve the right to cancel any print at any time. The completion of a print in the space is not guaranteed.
-<details>
+</details>
 ### **Printing**
-<summary>Printing</summary>
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. You can also monitor your print remotely using formlabs' Preform program or Bambu Lab's Bambu Studio. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
 > [!NOTE]
 >  For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader.
-<details>
 
 ### **Post-Processing**
 <summary>Post-Processing</summary>
 Post processing is required for prints using the Discovery Lab's Printers. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with post-processing (if requested).
-</details>
-</details>
-</details>
-</details>
-</details>
