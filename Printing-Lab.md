@@ -3,6 +3,12 @@
 The Printing Lab is outfitted with all the equipment and materials you need for rapid prototyping, manufacturing parts with complex geometries, or fabricating Microfluidic devices. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
 
 ## Available Equipment
+|     |    | 
+| :--:| :-:| 
+| **Additive Manufacturing Equipment** Additive manufacturing, or 3D printing, involves creating an object by adding material layer by layer, following a digital blueprint. This method minimizes waste and allows for complex designs, though material choices can be limited, and print times can be lengthy for certain objects. | ![Photo of Additive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Additive%20Manufacturing.png)|** Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.| ![Photo of Subtractive Manufacturing Process] (https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
+
+
+
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
 * [Digital Light Processing (DLP) / Microfluidics Printer | CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)
 * [FDM - Fused Deposition Modeling | Bambu Labs P1S](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/FDM-Printer-%7C-Bambu-Labs-P1S)
