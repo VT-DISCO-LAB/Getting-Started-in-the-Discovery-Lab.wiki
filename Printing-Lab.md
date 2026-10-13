@@ -21,6 +21,14 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 *Cost depends on material (resin) selection
 
 
+# **3D Printing Process**
+* Step 1 Find a Model: Create or download a 3D model
+* Step 2 Select a Printer: Choose the printer that best fits your needs
+* Step 3 Preparing your Model for Printing: Come into the Discovery Lab and we can help you prepare your model
+* Step 4 Printing: Print your model
+* Step 5 Post Processing: Complete any necessary post-processing steps for your print
+
+
 ## 3D Model Design
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 
