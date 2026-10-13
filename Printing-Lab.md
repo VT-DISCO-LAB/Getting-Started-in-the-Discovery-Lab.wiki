@@ -43,16 +43,12 @@ Comparison of Available Printing Equipment
 </details>
 
 ## **Getting Started with 3D Printing**
-<details>
-<summary> 3D Printing Process</summary>
-**3D Printing Process**
+### **3D Printing Process**
 * Step 1 Find a Model: Create or download a 3D model
 * Step 2 Select a Printer: Choose the printer that best fits your needs
 * Step 3 Preparing your Model for Printing: Come into the Discovery Lab and we can help you prepare your model
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
-</details>
-
 <details>
 ### **Model Design**
 <summary>Model Design</summary>
