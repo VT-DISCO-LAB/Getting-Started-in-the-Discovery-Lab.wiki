@@ -71,6 +71,7 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
 
+
 >[!IMPORTANT]
 >Things to Keep In Mind When Designing or Download Models <br>
 * **Format:** You will need your model saved as an .stl or .obj file 
@@ -110,6 +111,7 @@ Use this information to **Submit a Request to Use the Discovery Lab's 3-D Printi
 
 Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
 
+
 > [!IMPORTANT]
 > Remember to keep the following guidelines in mind before submitting your request.
 * **Time:** Your print must have an estimated print time less than 8 hours.
@@ -121,7 +123,7 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 ### **Printing**
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. You can also monitor your print remotely using formlabs' Preform program or Bambu Lab's Bambu Studio. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
-> [!NOTE]
+> [!IMPORTANT]
 > For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader.
 
 ### **Post-Processing**
