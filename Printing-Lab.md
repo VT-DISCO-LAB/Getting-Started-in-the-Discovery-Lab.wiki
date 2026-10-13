@@ -20,6 +20,7 @@ See below for a brief overview of the different 3D printing technologies availab
 |![SLA Printing Graphic](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/SLA%20Graphic.png)|**Stereolithography (SLA)**|[Formlabs Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/SLA-Printing-%7C-Formlabs-Form-4)|•Is a 3D printing technology where an object is produced by using light-activated polymerization to selectively cure liquid photopolymer resin<br>•SLA is an ideal technique when you need strength and accuracy and/or when geometry may be to complex to achieve with FDM printing<br>• Most SLA resins afford high-temperature resistance, sterilizability, and biocompatibility.|
 |![Digital Light Processing (DLP)](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/DLP%20Printer%20Graphic.png)|**Digital Light Processing (DLP) Printing**|[CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)|•Similar to SLA printing, DLP printing forms an object by selectively curing layers of liquid resin.<br>•Unlike with SLA, DLP uses a digital light source to cure entire layers simultaneously, leading to faster print times.<br>•DLP prints have extremely high resolution.<br>•The Discovery Lab's DLP printer is purpose build for microfluidic applications (more on this later in the module).
 <details>
+
 <summary>Comparison of Available Printing Equipment</summary>
 
 Comparison of Available Printing Equipment
