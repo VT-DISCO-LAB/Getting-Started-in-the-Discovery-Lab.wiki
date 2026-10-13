@@ -49,11 +49,14 @@ Comparison of Available Printing Equipment
 * Step 3 Preparing your Model for Printing: Come into the Discovery Lab and we can help you prepare your model
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
+
+### **Find a Model**
 <details>
-### **Model Design**
-<summary>Model Design</summary>
+<summary>Find a Model</summary>
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
+<details>
 #### Resources for Designing Models
+<summary>Resources for Designing Models</summary>
 It all starts with CAD - any program you can use to create 3D models. 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
