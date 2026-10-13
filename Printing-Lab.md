@@ -61,6 +61,7 @@ It all starts with CAD - any program you can use to create 3D models.
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
 </details>
+<details>
 <summary>Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online. 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
@@ -74,7 +75,6 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
 </details>
-
 
 ### **Selecting Your Printer**
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
@@ -95,6 +95,7 @@ For our SLA printers, we are able to print with any 405 nm photopolymer resin. R
 |[Fast Model Resin](https://formlabs.com/store/materials/fast-model-resin/)|---|[PLA Basic](https://us.store.bambulab.com/products/pla-basic-filament?srsltid=AfmBOoojv8R9jMyQ4QaFn7nmgOnefux_ToRmo4X_QlUr1uCo5E9T_faP)|
 |[Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/)|---|---|
 </details>
+
 <details>
 <summary>Slicing Process</summary> 
 After you slice your model, you will get a preview of your print. This will include the estimated print time, material usage, and any supports that will be needed. Use this information to **Submit a Request to Use the Discovery Lab's 3-D Printing Technologies** - In order to use the Discovery Lab's 3-D printers you first need to complete our required training and submit a [request to use one of our 3-D printers](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hGiVYK0Q-kCGPU8yweOjeuM5fq9CNiJFt12_6fej-pZUN1hQSUszMThVNlFTV1pWTlJISVU1V1NQTi4u) 
