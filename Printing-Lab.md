@@ -2,7 +2,8 @@
 
 The Printing Lab is outfitted with all the equipment and materials you need for rapid prototyping, manufacturing parts with complex geometries, or fabricating Microfluidic devices. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
 
-# **Getting Started with 3D Printing**
+
+
 
 ## Available Equipment
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
@@ -20,6 +21,9 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 
 *Cost depends on material (resin) selection
 
+
+
+# **Getting Started with 3D Printing**
 
 # **3D Printing Process**
 * Step 1 Find a Model: Create or download a 3D model
@@ -46,17 +50,33 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
 
-**Note: You will need your model saved as an .stl or .obj file for printing in the Discovery Lab**
+
+##### Things to Keep In Mind When Designing or Download Models
+* **Format:** You will need your model saved as an .stl or .obj file 
+* **Size*:** Make sure your model fits within your selected printer's build volume 
+* **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
+* **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
+* **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
 
 
-## Preparing your Print
-**Submitting a Request to Use the Discovery Lab's 3-D Printing Technologies** | In order to use the Discovery Lab's 3-D printers you first need to complete our required training and submit a [request to use one of our 3-D printers](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hGiVYK0Q-kCGPU8yweOjeuM5fq9CNiJFt12_6fej-pZUN1hQSUszMThVNlFTV1pWTlJISVU1V1NQTi4u) Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
 
 
-**File Format** | In the Discovery Lab, we are only able to use .stl, .obj, and/or .step files for printing models. A Discovery Lab Peer Leader will assist you with preparing your print.
+### Selecting Your Printer
+After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
 
 
-**Printing Material** | Currently, we stock the following resins and fillaments that are available to Discovery Lab users. For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). For our SLA printers, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project.
+
+
+### Preparing Your Print
+Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
+
+
+#### Printing Material 
+Currently, we stock the following resins and fillaments. These are available to Discovery Lab users. Printing in the lab is completely free for all student users.
+
+For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). 
+
+For our SLA printers, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project. 
 
 | SLA Printer Resins  | DLP Printer Resins | Thermoplastic - FDM |
 | --------------------| ------------------ | ------------------- |
@@ -67,13 +87,15 @@ Don't want to learn CAD? No worries, there are tons of files online.
 |[Flexible 80A Resin](https://formlabs.com/store/materials/flexible-80a-resin/)|---|---|
 
 
-### FDM / SLA Printing
-* We slice all models to be printed in the Discovery Lab. A Discovery Lab Peer Leader will help you with the slicing process
-* After slicing is completed, you will have an opportunity to preview your print - estimated printing time, estimated material usage, notification of any supports that might be needed. Before starting a print, we will make sure it falls with our limits!
+#### Slicing Process
+After you slice your model, you will get a preview of your print. This will include the estimated print time, material usage, and any supports that will be needed. Use this information to **Submit a Request to Use the Discovery Lab's 3-D Printing Technologies** - In order to use the Discovery Lab's 3-D printers you first need to complete our required training and submit a [request to use one of our 3-D printers](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hGiVYK0Q-kCGPU8yweOjeuM5fq9CNiJFt12_6fej-pZUN1hQSUszMThVNlFTV1pWTlJISVU1V1NQTi4u) 
+
+Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
 
 
-### DLP / Microfluidics Printing
-* The Discovery Lab's Digital Light Processing (DLP) Printer is purpose-build for microfluidic part / chip manufacturing. Utilization of the DLP is restricted to trained and approved Lab users. 
+
+
+
 
 
 ## Printing
