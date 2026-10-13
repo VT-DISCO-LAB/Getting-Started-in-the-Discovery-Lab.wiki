@@ -97,7 +97,7 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 * **Time:** Your print must have an estimated print time less than 8 hours.
 * **Volume (SLA Printing Only):** Your print must use less than 100ml of resin.
 * **Concurrent Prints:** You must not have any prints currently in the printing queu or actively printing.
-
+* **Print Management:** The Discovery Lab Leadership Team and Peer Leaders reserve the right to deny any model from being printed. Discovery Lab Leadership Team members and Peer Leaders reserve the right to cancel any print at any time. The completion of a print in the space is not guaranteed.
 
 
 
