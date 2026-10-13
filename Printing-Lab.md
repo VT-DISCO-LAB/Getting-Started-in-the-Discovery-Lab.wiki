@@ -64,6 +64,7 @@ It all starts with CAD - any program you can use to create 3D models.<br>
 
 <details>
 <summary>Resources for Finding Models</summary>
+
 Don't want to learn CAD? No worries, there are tons of files online.<br> 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
@@ -71,6 +72,7 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 
 > [!NOTE] 
 > Things to Keep In Mind When Designing or Download Models
+
 * **Format:** You will need your model saved as an .stl or .obj file 
 * **Size*:** Make sure your model fits within your selected printer's build volume 
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
@@ -83,10 +85,12 @@ After you have finalized your model. You will need to select the printer that be
 
 ### **Preparing your Model for Printing**
 Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
+
 <details>
 <summary>Printing Material</summary> 
-Currently, we stock the following resins and fillaments. These are available to Discovery Lab users. Printing in the lab is completely free for all student users.
-For the SLA printer we can work with users to order specific [Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist). 
+
+Currently, we stock the following resins and fillaments. These are available to Discovery Lab users. Printing in the lab is completely free for all student users.<br>
+For the SLA printer we can work with users to order specific [!Formlabs Resin](https://formlabs.com/materials/?srsltid%5B0%5D=AfmBOoorQP7fhv9QD_iMX8HMKDx_wuOyTTeyi81W-i_4Ty3pk4dIN_S4#materialproductlist).<br> 
 For our SLA printers, we are able to print with any 405 nm photopolymer resin. Reach out to the Discovery Lab team if you have questions about which material is best suited for your project. 
 
 | SLA Printer Resins  | DLP Printer Resins | Thermoplastic - FDM |
