@@ -71,8 +71,8 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
 
-> [!NOTE]
-> Things to Keep In Mind When Designing or Download Models <br>
+>[!IMPORTANT]
+>Things to Keep In Mind When Designing or Download Models <br>
 * **Format:** You will need your model saved as an .stl or .obj file 
 * **Size:** Make sure your model fits within your selected printer's build volume 
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
@@ -110,7 +110,7 @@ Use this information to **Submit a Request to Use the Discovery Lab's 3-D Printi
 
 Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
 
-> [!NOTE] 
+> [!IMPORTANT]
 > Remember to keep the following guidelines in mind before submitting your request.
 * **Time:** Your print must have an estimated print time less than 8 hours.
 * **Volume (SLA Printing Only):** Your print must use less than 100ml of resin.
@@ -122,7 +122,7 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. You can also monitor your print remotely using formlabs' Preform program or Bambu Lab's Bambu Studio. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
 > [!NOTE]
->  For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader.
+> For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader.
 
 ### **Post-Processing**
 Post processing is required for prints using the Discovery Lab's Printers. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with post-processing (if requested).
