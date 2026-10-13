@@ -8,4 +8,4 @@
 |![Data Analytics Graphic Icon](.)| [Data Analytics Space](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)|
 |![Printing lab Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Printing%20Lab%20Graphic.png)|[Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)|
 |![Dirty Lab Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Dirty%20Lab%20Graphic%20Icon.png)|["Dirty Lab"](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/%22Dirty%22-Lab)
-|![Microscopy Room Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room%20Graphic.png)| [Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)|
+|![Microscopy Room Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/microscopy%20room%20graphic%20pink.png)| [Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)|
