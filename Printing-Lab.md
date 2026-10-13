@@ -2,6 +2,7 @@
 
 The Printing Lab is outfitted with all the equipment and materials you need for rapid prototyping, manufacturing parts with complex geometries, or fabricating Microfluidic devices. The information below, provides: an overview of the advantages and disadvantages of the Discovery Lab's different 3D printing technologies, how to get submit and process your print, and additional resources.
 
+#**Getting Started with 3D Printing**
 
 ## Available Equipment
 * [SLA - Stereolithography Printer | Formlab Form 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Formlabs-Form-4)
