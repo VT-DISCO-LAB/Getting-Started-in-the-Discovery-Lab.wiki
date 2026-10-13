@@ -51,7 +51,11 @@ Comparison of Available Printing Equipment
 * Step 3 Preparing your Model for Printing: Come into the Discovery Lab and we can help you prepare your model
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
+</details>
+
+<details>
 ### **Model Design**
+<summary>Model Design</summary>
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 #### Resources for Designing Models
 It all starts with CAD - any program you can use to create 3D models. 
@@ -72,9 +76,13 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
+<details>
 ### **Selecting Your Printer**
+<summary>Selecting Your Printer</summary>
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
+<details>
 ### **Preparing Your Print**
+<summary>Preparing Your Print</summary>
 Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
 #### Printing Material 
 Currently, we stock the following resins and fillaments. These are available to Discovery Lab users. Printing in the lab is completely free for all student users.
@@ -99,14 +107,20 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 * **Volume (SLA Printing Only):** Your print must use less than 100ml of resin.
 * **Concurrent Prints:** You must not have any prints currently in the printing queu or actively printing.
 * **Print Management:** The Discovery Lab Leadership Team and Peer Leaders reserve the right to deny any model from being printed. Discovery Lab Leadership Team members and Peer Leaders reserve the right to cancel any print at any time. The completion of a print in the space is not guaranteed.
-
+<details>
 ### **Printing**
+<summary>Printing</summary>
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. You can also monitor your print remotely using formlabs' Preform program or Bambu Lab's Bambu Studio. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
 > [!NOTE]
 >  For users that have completed the Printing Lab Training module and been signed off to operate the SLA printer or FDM Printer, you are able to process and initiate your print without a Discovery Lab Peer Leader.
+<details>
 
 ### **Post-Processing**
+<summary>Post-Processing</summary>
 Post processing is required for prints using the Discovery Lab's Printers. Prost-processing may include washing, removing supports, curing, etc. A Discover Lab Peer Leader will assist you with post-processing (if requested).
-
+</details>
+</details>
+</details>
+</details>
 </details>
