@@ -71,8 +71,8 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
 
-> [!NOTE] 
-> Things to Keep In Mind When Designing or Download Models
+> [!NOTE]
+> Things to Keep In Mind When Designing or Download Models <br>
 * **Format:** You will need your model saved as an .stl or .obj file 
 * **Size*:** Make sure your model fits within your selected printer's build volume 
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
