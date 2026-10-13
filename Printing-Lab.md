@@ -63,7 +63,9 @@ It all starts with CAD - any program you can use to create 3D models.
 * [Blender](https://www.blender.org/): A free and open-source 3D modeling software. Best suited for creating complex models
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
+<details>
 #### Resources for Finding Models</summary>
+<summary>Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online. 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
@@ -75,12 +77,17 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
-<details>
+</details>
+</details>
+</details>
+
 ### **Selecting Your Printer**
+<details>
 <summary>Selecting Your Printer</summary>
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
-<details>
+</details>
 ### **Preparing Your Print**
+<details>
 <summary>Preparing Your Print</summary>
 Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
 #### Printing Material 
