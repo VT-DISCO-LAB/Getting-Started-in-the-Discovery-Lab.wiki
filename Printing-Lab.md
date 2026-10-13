@@ -34,6 +34,7 @@ Comparison of Available Printing Equipment
 
 <details>
 <summary>Available Subtractive Manufacturing Equipment</summary>
+
 Available Subtractive Manufacturing Equipment
 |        | Type of Technology       | Available Equipment | Description of Technology                                               | 
 | :------| :------------------------| :----------------- | :---------------------------------------------------------------------- |
@@ -41,9 +42,10 @@ Available Subtractive Manufacturing Equipment
 |![Automatic Cutting Machine](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Automatic%20Cutter%20Graphic.png)|**Automatic Cutting Machine**| [Cricut Maker 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cricut-Maker-4)|•The Discovery Lab's Cricut Maker 4 is available for users to cut, deboss, and/or engrave a range of flat materials, including paper, cardstock, fabric, vinyl, and leather.<br>•The Cricut Maker 4 is also able to: help you manufacture paper-based microfluidic devices, rapidly prototype custom gaskets and seals for other lab equipment, produce custom filter papers, or producing wearable sensors.|
 <details>
 
+
 <details>
-<summary> **Getting Started with 3D Printing**</summary>
-# **Getting Started with 3D Printing**
+<summary> Getting Started with 3D Printing**</summary>
+ **Getting Started with 3D Printing**
 
 ## **3D Printing Process**
 * Step 1 Find a Model: Create or download a 3D model
