@@ -9,7 +9,7 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 |**Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.|![Photo of Subtractive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
 <details>
 <summary> Available 3D Printing Technologies</summary>
-### Available 3D Printing Technologies
+Available 3D Printing Technologies
 The Discovery Lab provides a variety of 3D printing technologies, each of which presents its own set of advantages and disadvantages.
 
 See below for a brief overview of the different 3D printing technologies available for users.
@@ -20,7 +20,7 @@ See below for a brief overview of the different 3D printing technologies availab
 |![Digital Light Processing (DLP)](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/DLP%20Printer%20Graphic.png)|**Digital Light Processing (DLP) Printing**|[CADworks H-Series](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cadworks-Microfluidics-Printer)|•Similar to SLA printing, DLP printing forms an object by selectively curing layers of liquid resin.<br>•Unlike with SLA, DLP uses a digital light source to cure entire layers simultaneously, leading to faster print times.<br>•DLP prints have extremely high resolution.<br>•The Discovery Lab's DLP printer is purpose build for microfluidic applications (more on this later in the module).
 <details>
 <summary>Comparison of Available Printing Equipment</summary>
-#### Comparison of Available Printing Equipment
+Comparison of Available Printing Equipment
 | Printing Technology    | Material Strength   | Accuracy   | Geometric Freedom   | Relative Cost   | Photo |
 | :---------------------:| :------------------:| :--------: | :-----------------: | :-------------: | :----:|
 | FDM Printer | Very Good | Fair to Good | Fair | $ |![photo of the Discovery Lab's FDM printer](???)|
