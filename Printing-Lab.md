@@ -92,7 +92,11 @@ After you slice your model, you will get a preview of your print. This will incl
 
 Once your form has been submitted, a member of the Discovery Lab Team will review your request and follow up with any additional questions (if needed) and final approval for your print. You will receive an email or teams message once your print is complete. 
 
-
+[!NOTE] 
+Remember to keep the following guidelines in mind before submitting your request.
+* **Time:** Your print must have an estimated print time less than 8 hours.
+* **Volume (SLA Printing Only):** Your print must use less than 100ml of resin.
+* **Concurrent Prints:** You must not have any prints currently in the printing queu or actively printing.
 
 
 
