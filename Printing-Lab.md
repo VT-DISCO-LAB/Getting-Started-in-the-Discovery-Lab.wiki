@@ -46,7 +46,7 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
 
-** Note ** You will need your model saved as an .stl or .obj file for printing in the Discovery Lab
+**Note: You will need your model saved as an .stl or .obj file for printing in the Discovery Lab**
 
 
 ## Preparing your Print
