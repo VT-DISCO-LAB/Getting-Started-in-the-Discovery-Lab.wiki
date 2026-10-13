@@ -79,7 +79,7 @@ Don't want to learn CAD? No worries, there are tons of files online.
 ### **Selecting Your Printer**
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
 
-### **Preparing Your Print**
+### **Preparing your Model for Printing**
 Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
 <details>
 <summary>Printing Material</summary> 
@@ -108,6 +108,7 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 * **Concurrent Prints:** You must not have any prints currently in the printing queu or actively printing.
 * **Print Management:** The Discovery Lab Leadership Team and Peer Leaders reserve the right to deny any model from being printed. Discovery Lab Leadership Team members and Peer Leaders reserve the right to cancel any print at any time. The completion of a print in the space is not guaranteed.
 </details>
+
 ### **Printing**
 Once your model is prepared, a Discovery Lab Peer Leader will help start your print. We will monitor the print to make sure it is printing correctly. You can also monitor your print remotely using formlabs' Preform program or Bambu Lab's Bambu Studio. If there are any issues we will email you a notification and work with you to troubleshoot issues.
 
