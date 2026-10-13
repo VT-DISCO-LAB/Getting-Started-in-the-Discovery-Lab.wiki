@@ -50,13 +50,12 @@ Comparison of Available Printing Equipment
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
 
-### **Find a Model**
+
 <details>
-<summary>Find a Model</summary>
+<summary>### **Find a Model**</summary>
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 <details>
-#### Resources for Designing Models
-<summary>Resources for Designing Models</summary>
+<summary>#### Resources for Designing Models</summary>
 It all starts with CAD - any program you can use to create 3D models. 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
@@ -64,8 +63,7 @@ It all starts with CAD - any program you can use to create 3D models.
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
 <details>
-#### Resources for Finding Models</summary>
-<summary>Resources for Finding Models</summary>
+<summary>#### Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online. 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
