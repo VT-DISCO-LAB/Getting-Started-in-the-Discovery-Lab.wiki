@@ -7,7 +7,7 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 |:----|:---| 
 | **Additive Manufacturing Equipment** Additive manufacturing, or 3D printing, involves creating an object by adding material layer by layer, following a digital blueprint. This method minimizes waste and allows for complex designs, though material choices can be limited, and print times can be lengthy for certain objects. | ![Photo of Additive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Additive%20Manufacturing.png)| 
 |**Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.|![Photo of Subtractive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
-<details open>
+<details>
 <summary> Available 3D Printing Technologies</summary>
 Available 3D Printing Technologies
 The Discovery Lab provides a variety of 3D printing technologies, each of which presents its own set of advantages and disadvantages.
@@ -32,7 +32,7 @@ Comparison of Available Printing Equipment
 </details>
 </details>
 
-<details open>
+<details>
 <summary>Available Subtractive Manufacturing Equipment</summary>
 
 Available Subtractive Manufacturing Equipment
@@ -43,33 +43,30 @@ Available Subtractive Manufacturing Equipment
 </details>
 
 <details open>
-<summary> Getting Started with 3D Printing</summary>
-Getting Started with 3D Printing
-
-## **3D Printing Process**
+<summary> 3D Printing Process</summary>
+**3D Printing Process
 * Step 1 Find a Model: Create or download a 3D model
 * Step 2 Select a Printer: Choose the printer that best fits your needs
 * Step 3 Preparing your Model for Printing: Come into the Discovery Lab and we can help you prepare your model
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
-
-### Create or Download a 3D Model
+<details>
+<summary>Create or Download a 3D Model</summary>
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
-
-#### Resources for Designing Models
+<details>
+<summary>Resources for Designing Models</summary>
 It all starts with CAD - any program you can use to create 3D models. 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
 * [Blender](https://www.blender.org/): A free and open-source 3D modeling software. Best suited for creating complex models
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
-
-#### Resources for Finding Models
+<details>
+<summary>Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online. 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
-
 > [!NOTE] 
 > Things to Keep In Mind When Designing or Download Models
 * **Format:** You will need your model saved as an .stl or .obj file 
@@ -77,7 +74,7 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * **Tolerance:** Consider the tolerances of the model. Some models may require specific tolerances to fit together correctly. Typical printers have a tolerance of 0.2mm.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
-
+<details>
 ### Selecting Your Printer
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
 
