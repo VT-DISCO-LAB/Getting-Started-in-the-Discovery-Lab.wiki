@@ -29,22 +29,24 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
 
 
-## 3D Model Design
+### Create or Download a 3D Model
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 
-
-### Resources for Finding Models
-* [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
-* [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
-* [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
-
-
-### Resources for Designing Models
+#### Resources for Designing Models
+It all starts with CAD - any program you can use to create 3D models. 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
 * [Blender](https://www.blender.org/): A free and open-source 3D modeling software. Best suited for creating complex models
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
+
+#### Resources for Finding Models
+Don't want to learn CAD? No worries, there are tons of files online. 
+* [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
+* [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
+* [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
+
+** Note ** You will need your model saved as an .stl or .obj file for printing in the Discovery Lab
 
 
 ## Preparing your Print
