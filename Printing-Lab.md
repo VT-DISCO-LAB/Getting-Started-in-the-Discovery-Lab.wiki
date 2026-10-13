@@ -7,9 +7,9 @@ The Printing Lab is outfitted with all the equipment and materials you need for 
 |:----|:---| 
 | **Additive Manufacturing Equipment** Additive manufacturing, or 3D printing, involves creating an object by adding material layer by layer, following a digital blueprint. This method minimizes waste and allows for complex designs, though material choices can be limited, and print times can be lengthy for certain objects. | ![Photo of Additive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Additive%20Manufacturing.png)| 
 |**Subtractive Manufacturing Process** Subtractive manufacturing starts with a solid block of material, and excess material is removed, or 'subtracted,' using various tools to achieve the desired shape. This process is precise and can use a variety of materials, but material waste and higher costs for low volumes are notable downsides.|![Photo of Subtractive Manufacturing Process](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Subtractive%20Manufacturing.png)|
+### Available 3D Printing Technologies
 <details>
 <summary> Available 3D Printing Technologies</summary>
-Available 3D Printing Technologies
 The Discovery Lab provides a variety of 3D printing technologies, each of which presents its own set of advantages and disadvantages.
 
 See below for a brief overview of the different 3D printing technologies available for users.
@@ -31,38 +31,36 @@ Comparison of Available Printing Equipment
 *Cost depends on material (resin) selection
 </details>
 </details>
-
+### Available Subtractive Manufacturing Equipment
 <details>
 <summary>Available Subtractive Manufacturing Equipment</summary>
 
-Available Subtractive Manufacturing Equipment
 |        | Type of Technology       | Available Equipment | Description of Technology                                               | 
 | :------| :------------------------| :----------------- | :---------------------------------------------------------------------- |
 | ![Benchtop CNC Mill](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/CNC%20Mill%20Canvas%20Graphic.png)|Benchtop CNC Mill| [Nomad 3 Benchtop CNC](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/CNC-Mill)|•The Discovery Lab's Carbide 3D Nomad 3 is a fully enclosed bench top milling machine. Capable of carving, cutting, and engraving a range of materials, including soft metals (e.g. aluminum & brass) plastics, woods, and machining wax. <br>•You can use the Nomad 3 for printable circuit board (PCB) manufacturing, prototyping mechanical parts, small woodworking projects, or lost-wax casting.|
 |![Automatic Cutting Machine](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Automatic%20Cutter%20Graphic.png)|**Automatic Cutting Machine**| [Cricut Maker 4](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Cricut-Maker-4)|•The Discovery Lab's Cricut Maker 4 is available for users to cut, deboss, and/or engrave a range of flat materials, including paper, cardstock, fabric, vinyl, and leather.<br>•The Cricut Maker 4 is also able to: help you manufacture paper-based microfluidic devices, rapidly prototype custom gaskets and seals for other lab equipment, produce custom filter papers, or producing wearable sensors.|
 </details>
 
-<details open>
+## **Getting Started with 3D Printing**
+<details>
 <summary> 3D Printing Process</summary>
-**3D Printing Process
+**3D Printing Process**
 * Step 1 Find a Model: Create or download a 3D model
 * Step 2 Select a Printer: Choose the printer that best fits your needs
 * Step 3 Preparing your Model for Printing: Come into the Discovery Lab and we can help you prepare your model
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
-<details>
-<summary>Create or Download a 3D Model</summary>
+### **Model Design**
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 <details>
-<summary>Resources for Designing Models</summary>
+#### Resources for Designing Models
 It all starts with CAD - any program you can use to create 3D models. 
 * [TinkerCAD](https://www.tinkercad.com/): A free online CAD tool that is ideal for beginners
 * [Fusion360](https://www.autodesk.com/products/fusion-360/overview): A free CAD tool for more advanced users
 * [Blender](https://www.blender.org/): A free and open-source 3D modeling software. Best suited for creating complex models
 * [SolidWorks](https://www.solidworks.com/): A professional CAD software that is used by industry
 * [AutoCAD](https://www.autodesk.com/products/autocad/overview): A professional CAD software that is used by industry
-<details>
-<summary>Resources for Finding Models</summary>
+#### Resources for Finding Models</summary>
 Don't want to learn CAD? No worries, there are tons of files online. 
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
@@ -75,10 +73,9 @@ Don't want to learn CAD? No worries, there are tons of files online.
 * **Orientation:** Consider how the model will be oriented during printing. Some models may require supports or may not print well in certain orientations.
 * **Minimal Wall Thickness**: Ensure the model has a minimum wall thickness of 1.2mm to ensure structural integrity.
 <details>
-### Selecting Your Printer
+### **Selecting Your Printer**
 After you have finalized your model. You will need to select the printer that best fits your purpose. See above for a detailed description of the different strengths and weaknesses of our available 3D printers. If you are unsure of which printer to use, reach out to a Peer Leader.
-
-### Preparing Your Print
+### **Preparing Your Print**
 Once you have prepared your model and selected your printer. You will need to use a slicing software to slice your model. A Peer Leader or member of the Discovery Lab's Leadership team is happy to assist you with the slicing process - If requested.
 
 #### Printing Material 
