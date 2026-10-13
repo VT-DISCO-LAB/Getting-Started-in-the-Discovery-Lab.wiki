@@ -4,8 +4,8 @@
 |![Wet Lab Graphic Icon](    |[Wet Labs](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Wet-Labs)|
 |![Fabrication Lab Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Fabricaiton%20Lab%20Graphic.png)|[Fabrication Lab] (https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Fabrication-Lab)|
 |![Circuit Build Room Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Circuit%20Buil%20Room%20Graphic.png)| [Circuit Build Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Circuit-Build-Room)
-|![Instrument Lab Graphic Icon](.) |[Instrument Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Instrument-Lab)|
+|![Instrument Lab Graphic Icon](https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Instrument%20Lab%20Graphic.png) |[Instrument Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Instrument-Lab)|
 |![Data Analytics Graphic Icon](.)| [Data Analytics Space](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Data-Analytics-Space)|
 |![Printing lab Graphic Icon](.)|[Printing Lab](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Printing-Lab)|
 |![Dirty Lab Graphic Icon](.)|["Dirty Lab"](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/%22Dirty%22-Lab)
-|![Microscopy Room Graphic] Icon (.)| Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)|
+|![Microscopy Room Graphic] Icon (https://github.com/VT-DISCO-LAB/Discovery-Lab-Photos/blob/main/Microscopy%20Room%20Graphic.png)| [Microscopy Room](https://github.com/VT-DISCO-LAB/Getting-Started-in-the-Discovery-Lab/wiki/Microscopy-Room)|
