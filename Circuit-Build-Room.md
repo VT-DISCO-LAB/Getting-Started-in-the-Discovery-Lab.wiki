@@ -18,7 +18,7 @@ The Circuit Build Room is also outfitted with the Discovery Lab's [Voltera V-One
 * Function Generator guide
 * Multimeter Guide
   * [How to Use a Multimeter](https://www.fluke.com/en-us/learn/online-courses/digital-multimeter-basics-online-course)
-  * [Pro Tips For Using Your Multimeter] (https://www.fluke.com/en-us/learn/blog/electrical/fluke-pro-tips?srsltid=AU7gw4W2oBqgv5g15ZPqmdOPsfYwTjjXR1tlFci1ks1gq6vmoq6oZn5i)
+  * [Pro Tips For Using Your Multimeter](https://www.fluke.com/en-us/learn/blog/electrical/fluke-pro-tips?srsltid=AU7gw4W2oBqgv5g15ZPqmdOPsfYwTjjXR1tlFci1ks1gq6vmoq6oZn5i)
 * Power Supply Guide
 * Soldering guide
 
