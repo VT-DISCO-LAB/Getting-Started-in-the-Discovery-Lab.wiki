@@ -126,6 +126,16 @@ Once your form has been submitted, a member of the Discovery Lab Team will revie
 * **Volume (SLA Printing Only):** Your print must use less than 100ml of resin.
 * **Concurrent Prints:** You must not have any prints currently in the printing queu or actively printing.
 * **Print Management:** The Discovery Lab Leadership Team and Peer Leaders reserve the right to deny any model from being printed. Discovery Lab Leadership Team members and Peer Leaders reserve the right to cancel any print at any time. The completion of a print in the space is not guaranteed.
+
+> [!NOTE]
+> Some slicer settings to keep in mind when preparing your model
+
+* **Layer Heigh:** Depending upon your printer and material, you are able to adjust the height of each layer of your prin5. A smaller layer height typically means finer detail (but weaker parts) and longer print time. 
+* **Infill:** 3D printed parts often are allow with a certain infill percentages as printing completely solid pieces is a waste of time and resources. A [Complete Guide to Infills](https://help.prusa3d.com/article/infill-patterns_177130) can help you determine which pattern and percentage is best for your print.
+* **Perimeter/Shell Thickness:** This setting refers to the number of lines on the models's outer walls. More lines on the outer walls means a stronger print, but will also increase print time.
+* **Supports:** Supports are integral part of 3D printing process. Supports are used to support overhanging features of a model. Organic supports are easier to remove than grid supports.
+
+
 </details>
 
 ### **Printing**
