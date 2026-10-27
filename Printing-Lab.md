@@ -73,6 +73,10 @@ Don't want to learn CAD? No worries, there are tons of files online.<br>
 * [Printables](https://www.printables.com/): Library of 3D models (hosted by Prusa Research)
 * [Thingiverse](https://www.thingiverse.com/): Popular site for sharing 3D models
 * [Thangs](https://thangs.com/): A search engine for 3D models (search for models across multiple sites)
+* [GrabCAD](https://grabcad.com/library)
+* [Embodi3D](https://www.embodi3d.com/files/)
+* [Morpho Source by Duke University](https://www.morphosource.org/)
+* [NASA 3D Resources](https://science.nasa.gov/3d-resources/)
 
 > [!IMPORTANT]
 > Things to keep in mind when designing or downloading models.
