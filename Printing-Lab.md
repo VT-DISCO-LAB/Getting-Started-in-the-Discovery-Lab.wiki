@@ -53,6 +53,8 @@ Comparison of Available Printing Equipment
 * Step 4 Printing: Print your model
 * Step 5 Post Processing: Complete any necessary post-processing steps for your print
 
+
+
 ### **Find a Model**
 Before printing, you need a model to be printed. There are a wide variety of resources available for finding or designing models. If you are new to 3D printing, we recommend starting with a model that is already designed for 3D printing.
 <details>
